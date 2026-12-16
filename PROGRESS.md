@@ -32,7 +32,9 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Refactored CSS to semantic tokens (`--text`, `--surface`, `--deep`, `--on-deep`, `--on-acid`, `--border-strong`, `--shadow-color`, navigation/grid/marker tokens) and added dark refinements for cards, tags, visuals, stats band, CV band, footer.
 - Removed remaining blue underline marker on CV `fits?` accent for cleaner look.
 - QA: fresh context defaults to dark; toggle switches to light and persists after reload; desktop and mobile no horizontal overflow; no console errors on clean retest; local `ERR_CONNECTION_RESET` was transient server noise and did not reproduce.
-- Regenerated `og-card.png` from dark default design; ready to commit and push.
+- Regenerated `og-card.png` from dark default design.
+- Committed `b6ff427 feat: add dark mode default and cool light theme switcher` and pushed `main`; live Pages serves `data-theme="dark"` default and theme toggle.
+- Connection note: one local `ERR_CONNECTION_RESET` during screenshot QA was transient; clean retest had zero failed requests. Live site and assets return HTTP 200.
 
 ## 2026-12-16 12:00 WIB
 
