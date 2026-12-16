@@ -22,3 +22,10 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Centered hero card alignment, fixed DOSSIER ribbon overlap, added OG social card (`assets/img/og-card.png`, 1200×630) + OG/Twitter meta + canonical URL.
 - Added `.gitignore` (`.DS_Store`).
 - Ready to commit and push to `ajihairi/hamzhya-portfolio-directory` (only this folder; parent `career-ops-hq` untouched).
+
+## 2026-12-16 12:07 WIB
+
+- Committed `43a0121 feat: build portfolio directory site` and pushed `main` to `ajihairi/hamzhya-portfolio-directory`.
+- Enabled GitHub Pages (`main` / root) via API. Live URL: `https://ajihairi.github.io/hamzhya-portfolio-directory/`.
+- Only `hamzhya-portfolio-directory` was pushed; parent `career-ops-hq` repo untouched.
+- New sessions: run `git -C ~/works/career-ops-hq/hamzhya-portfolio-directory status` and read this file + `README.md` first.
