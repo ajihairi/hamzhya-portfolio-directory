@@ -15,7 +15,14 @@ Timestamped build/work log. New sessions: read this file first to see where the 
   - Used UI/UX Pro Max skill search outputs (E-Ink/Paper, Scroll-Triggered Storytelling, parallax/motion rules, accessibility/reduced motion).
   - Updated CV content to December 2026 version (AI Product Manager headline, AI competencies incl. LLM/RAG/prompt/evaluation/human-in-the-loop/governance, BRI end date Nov 2026), copied new PDF to `assets/cv/`, updated Drive link to new file `1VkrvVM52oQdZGqQI1HUNxCeBzL5k-bg2`.
   - Kept personal site card (`hamzhya.hairy.web.id`) even though temporarily unreachable.
-- Next: regenerate OG card from new design, run final desktop/mobile QA, commit and push.
+  - Regenerated OG card after refresh, verified desktop 1440px and mobile 390px, no console errors, no horizontal overflow, reveal/parallax/tilt/counters/menu work, no em/en dash in public content.
+- Next: commit and push refresh, then verify Pages deployment.
+
+## 2026-12-16 12:36 WIB
+
+- Committed `2ecb613 feat: refresh portfolio brand, typography, CV, and motion` and pushed `main`.
+- GitHub Pages updated: `/`, CSS, JS, Figma logo mark, Humaaans illustration, and December 2026 CV all return HTTP 200; page title now `Hamzhya Salsatinnov Hairy | AI Product Manager`.
+- Personal site card retained despite site being temporarily unreachable; Drive CV link updated to `1VkrvVM52oQdZGqQI1HUNxCeBzL5k-bg2`.
 
 ## 2026-12-16 12:00 WIB
 
