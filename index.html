@@ -1,12 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hamzhya Salsatinnov Hairy | AI Product Manager</title>
   <meta name="description" content="Hamzhya Salsatinnov Hairy, AI Product Manager with 8+ years across enterprise SaaS, ERP, agentic AI systems, fintech, healthcare, and native iOS. Product, design, and engineering in one loop.">
   <meta name="author" content="Hamzhya Salsatinnov Hairy">
-  <meta name="theme-color" content="#f2eee3">
+  <meta name="theme-color" content="#0b1020">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hsh-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hamzhya Salsatinnov Hairy | AI Product Manager">
@@ -42,6 +50,15 @@
 
       <div class="header-actions">
         <a class="header-cta" href="mailto:hamzhyatinnov@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
           <span></span><span></span>
         </button>

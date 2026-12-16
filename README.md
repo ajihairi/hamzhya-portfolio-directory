@@ -51,3 +51,5 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 - `movie-swift` is the only mobile project listed here.
 - Portfolio Directory meta card removed from the public site per feedback.
 - No em dashes in public content.
+- Dark mode is default (`data-theme="dark"` on `<html>`); light mode uses `#F4F4F6` base with cool gray derived shades (`#ECEEF2`, `#E2E5EC`) and white cards. Navbar has sun/moon icon toggle; preference persists in localStorage.
+- Dark palette: navy `#0B1020` page, `#0F1629` section, `#121A31` card, `#070B16` deep band, light text `#F4F4F6`, bright blue accents `#53B9F5` / `#7BCBFA`, lime `#C8F03E`.

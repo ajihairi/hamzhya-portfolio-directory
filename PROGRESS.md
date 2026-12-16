@@ -24,6 +24,16 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - GitHub Pages updated: `/`, CSS, JS, Figma logo mark, Humaaans illustration, and December 2026 CV all return HTTP 200; page title now `Hamzhya Salsatinnov Hairy | AI Product Manager`.
 - Personal site card retained despite site being temporarily unreachable; Drive CV link updated to `1VkrvVM52oQdZGqQI1HUNxCeBzL5k-bg2`.
 
+## 2026-12-16 12:52 WIB
+
+- Added dark mode as default with navbar sun/moon icon switcher; light preference saved in localStorage and applied before first paint.
+- Light mode converted to cool neutral `#F4F4F6` page, `#ECEEF2` section, `#E2E5EC` deeper paper, white cards; removed warm ivory tone.
+- Dark palette centered on logo navy/blue/cyan plus lime: page `#0B1020`, section `#0F1629`, card `#121A31`, deep band `#070B16`, text `#F4F4F6`, accents `#53B9F5` / `#7BCBFA` / `#C8F03E`.
+- Refactored CSS to semantic tokens (`--text`, `--surface`, `--deep`, `--on-deep`, `--on-acid`, `--border-strong`, `--shadow-color`, navigation/grid/marker tokens) and added dark refinements for cards, tags, visuals, stats band, CV band, footer.
+- Removed remaining blue underline marker on CV `fits?` accent for cleaner look.
+- QA: fresh context defaults to dark; toggle switches to light and persists after reload; desktop and mobile no horizontal overflow; no console errors on clean retest; local `ERR_CONNECTION_RESET` was transient server noise and did not reproduce.
+- Regenerated `og-card.png` from dark default design; ready to commit and push.
+
 ## 2026-12-16 12:00 WIB
 
 - Recon done: located latest CV PDF (`~/Downloads/Hamzhya Hairy - Technical Product Manager CV.pdf` = Drive file), extracted text via PDFKit.

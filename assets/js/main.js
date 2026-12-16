@@ -10,8 +10,33 @@
     .map((link) => doc.querySelector(link.getAttribute('href')))
     .filter(Boolean);
   const copyButtons = doc.querySelectorAll('[data-copy]');
+  const themeToggle = doc.querySelector('.theme-toggle');
+  const themeMeta = doc.querySelector('meta[name="theme-color"]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  // Theme switcher (dark is default; light preference is remembered)
+  const applyTheme = (theme, persist = true) => {
+    const next = theme === 'light' ? 'light' : 'dark';
+    doc.documentElement.dataset.theme = next;
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-label', next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      themeToggle.setAttribute('title', next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+    if (themeMeta) themeMeta.setAttribute('content', next === 'dark' ? '#0b1020' : '#f4f4f6');
+    if (persist) {
+      try {
+        localStorage.setItem('hsh-theme', next);
+      } catch (error) {}
+    }
+  };
+
+  applyTheme(doc.documentElement.dataset.theme === 'light' ? 'light' : 'dark', false);
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      applyTheme(doc.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+    });
+  }
 
   // Header elevation + scroll progress
   let scrollQueued = false;
