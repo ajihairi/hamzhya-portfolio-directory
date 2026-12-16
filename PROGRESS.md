@@ -28,4 +28,5 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Committed `43a0121 feat: build portfolio directory site` and pushed `main` to `ajihairi/hamzhya-portfolio-directory`.
 - Enabled GitHub Pages (`main` / root) via API. Live URL: `https://ajihairi.github.io/hamzhya-portfolio-directory/`.
 - Only `hamzhya-portfolio-directory` was pushed; parent `career-ops-hq` repo untouched.
+- GitHub Pages build completed: live site, CSS, JS, fonts, CV PDF, and OG image all return HTTP 200.
 - New sessions: run `git -C ~/works/career-ops-hq/hamzhya-portfolio-directory status` and read this file + `README.md` first.
