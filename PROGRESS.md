@@ -73,3 +73,12 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Updated `Let's talk` in header and mobile nav (home + detail pages) to WhatsApp `https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile.`.
 - QA: all 7 detail pages return 200, no console errors, no broken images, dark default + light toggle works on detail pages, mobile 390px no horizontal overflow on home and all detail pages (added `.case-* min-width: 0` fix), flow tabs/steps update inspector and UI screen, all local links resolve.
 - Committed `b9578de feat: add project detail pages, flows showcase, and WhatsApp CTA` and pushed `main`. Live Pages verified: home, all detail pages, `flows.js`, `project.css`, and project images return HTTP 200; live home contains flows section, project page links, and WhatsApp CTA.
+
+## 2026-12-16 13:42 WIB
+
+- Removed standalone homepage `03 / Flows & states` section and restored nav to About / Career / Work / CV.
+- Renamed all project card links from `Project page` to `See Details`, styled as primary-filled button with border and hard shadow.
+- Added **Work Project Showcase** group inside Work section above AI Experiments with three cards: Trakr ERP, Kesia HIS, BRI Design System. Each has custom schematic visual and `See Details`.
+- Created `projects/trakr-erp.html`, `projects/kesia-his.html`, `projects/bri-design-system.html`. Each page explains the product and embeds an interactive complete flow with UI screens, per-step interface states, and state rail using `assets/js/flows.js`.
+- Updated nav in existing detail pages (removed Flows, Work 03, CV 04).
+- QA: 10 project cards and 10 detail pages local links resolve, new detail flows switch states after click, no console errors, no mobile overflow 390px, no em dashes. Ready to push.

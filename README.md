@@ -8,8 +8,11 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 
 ```text
 .
-├── index.html                 # Single-page portfolio with flows showcase
-├── projects/                  # Seven dedicated project detail pages
+├── index.html                 # Single-page portfolio
+├── projects/                  # Ten dedicated project detail pages
+│   ├── trakr-erp.html         # Work Project Showcase: interactive flow, screens, states
+│   ├── kesia-his.html         # Work Project Showcase: interactive flow, screens, states
+│   ├── bri-design-system.html # Work Project Showcase: interactive flow, screens, states
 │   ├── internify-ai.html
 │   ├── figma-xml-to-ui.html
 │   ├── uteuk.html
@@ -61,8 +64,9 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 - `movie-swift` is the only mobile project listed here.
 - Portfolio Directory meta card removed from the public site per feedback.
 - No em dashes in public content.
-- Homepage has a Product craft section with three interactive case studies: Trakr ERP procure-to-pay, Kesia HIS back office, and BRI design system parity. Each shows a complete flow, UI screen schematic, and different interface states.
-- Each project card links to its own HTML detail page under `projects/`; external repo/docs/live links remain as secondary links.
+- Work section includes a **Work Project Showcase** group above AI Experiments with three product items: Trakr ERP, Kesia HIS, and BRI Design System. Each card has a primary-colored **See Details** button.
+- Those three detail pages contain the interactive complete flow, UI screen schematic, and different interface states; there is no standalone Flows section on the homepage.
+- Every project card links to its own HTML detail page under `projects/`; external repo/docs/live links remain as secondary links.
 - `Let's talk` CTAs open WhatsApp (`wa.me/6285157623307`) with a preset English message.
 - Dark mode is default (`data-theme="dark"` on `<html>`); light mode uses `#F4F4F6` base with cool gray derived shades (`#ECEEF2`, `#E2E5EC`) and white cards. Navbar has sun/moon icon toggle; preference persists in localStorage.
 - Dark palette: navy `#0B1020` page, `#0F1629` section, `#121A31` card, `#070B16` deep band, light text `#F4F4F6`, bright blue accents `#53B9F5` / `#7BCBFA`, lime `#C8F03E`.

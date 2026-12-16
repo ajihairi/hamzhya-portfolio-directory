@@ -499,3 +499,40 @@
   max-width: 100%;
   box-sizing: border-box;
 }
+
+.flow-showcase--single {
+  margin-top: 22px;
+}
+
+.flow-showcase--single .flow-panel {
+  padding: clamp(18px, 2.5vw, 28px);
+}
+
+.flow-showcase--single .flow-panel-head {
+  margin-bottom: 20px;
+}
+
+.flow-showcase--single .flow-inspector {
+  min-height: 0;
+}
+
+.case-hero-visual .project-visual {
+  width: 100%;
+  height: auto;
+  min-height: 250px;
+  border: 0;
+  padding: 24px 16px;
+}
+
+.case-hero-visual .project-visual .visual-label {
+  display: none;
+}
+
+.case-hero-visual .project-visual .trakr-shell {
+  height: 156px;
+}
+
+.case-hero-visual .project-visual .kesia-flow,
+.case-hero-visual .project-visual .bri-token {
+  margin-top: 0;
+}

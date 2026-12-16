@@ -3687,3 +3687,188 @@ html {
   .ui-window-bar { font-size: 8px; padding: 9px 10px; }
   .ui-status { font-size: 7px; padding: 3px 6px; }
 }
+
+/* =========================================================
+   See Details button + Work Project Showcase visuals
+   ========================================================= */
+
+.project-links {
+  align-items: center;
+}
+
+.project-links a.is-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-right: auto;
+  padding: 9px 13px;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-bottom: 1px solid var(--accent);
+  color: var(--on-accent);
+  font-family: var(--display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 var(--shadow-color);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.project-links a.is-details:hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+  border-bottom-color: var(--accent-deep);
+  color: var(--on-accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--shadow-color);
+}
+
+.project-links a.is-details span {
+  font-size: 13px;
+  line-height: 1;
+}
+
+/* Trakr visual */
+
+.visual-trakr {
+  background:
+    linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 18px 18px,
+    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 18px 18px,
+    var(--paper-2);
+  padding: 36px 16px 12px;
+}
+
+.visual-trakr .visual-label { color: var(--accent-deep); }
+
+.trakr-shell {
+  height: 132px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  overflow: hidden;
+}
+
+.trakr-side {
+  border-right: 1px solid var(--line-strong);
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 8px;
+}
+
+.trakr-side i {
+  display: block;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--line-strong);
+  opacity: 0.55;
+}
+
+.trakr-side i.is-active { background: var(--acid); opacity: 1; }
+
+.trakr-main { padding: 9px 10px; display: flex; flex-direction: column; gap: 6px; }
+
+.trakr-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.trakr-id { font-family: var(--mono); font-size: 8px; letter-spacing: 0.06em; color: var(--muted); }
+
+.trakr-badge {
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.08em;
+  padding: 2px 5px;
+  background: var(--acid);
+  border: 1px solid var(--border-strong);
+  color: var(--on-acid);
+}
+
+.trakr-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 7px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  font-size: 9px;
+}
+
+.trakr-row b { font-weight: 600; color: var(--text); }
+.trakr-row span { color: var(--muted); }
+.trakr-row .trakr-warn { color: var(--status-warn); }
+
+.trakr-bar { display: flex; gap: 3px; margin-top: auto; }
+.trakr-bar i { height: 5px; flex: 1; background: var(--accent); opacity: 0.7; }
+.trakr-bar i:last-child { background: var(--acid); opacity: 1; }
+
+/* Kesia visual */
+
+.visual-kesia {
+  background: var(--paper-2);
+  padding: 42px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.kesia-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; justify-content: center; }
+.kesia-flow i { font-style: normal; color: var(--accent); font-size: 11px; }
+
+.k-node {
+  padding: 7px 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.k-node.k-active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+.kesia-states { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+
+.kesia-states span {
+  padding: 4px 6px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.kesia-states .k-ok { border-color: var(--accent); color: var(--accent-deep); }
+
+/* BRI visual */
+
+.visual-bri {
+  background: var(--paper-2);
+  padding: 42px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+}
+
+.bri-token {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-family: var(--mono);
+  font-size: 8.5px;
+}
+
+.bri-token i { width: 14px; height: 14px; border: 1px solid var(--border-strong); flex-shrink: 0; }
+.bri-token code { font-family: var(--mono); color: var(--text); }
+
+.bri-states { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
+.bri-states span { padding: 4px 6px; border: 1px solid var(--line-strong); background: var(--paper); font-family: var(--mono); font-size: 7px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
+.bri-states span:first-child { background: var(--acid); border-color: var(--border-strong); color: var(--on-acid); }
