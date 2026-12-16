@@ -81,4 +81,5 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added **Work Project Showcase** group inside Work section above AI Experiments with three cards: Trakr ERP, Kesia HIS, BRI Design System. Each has custom schematic visual and `See Details`.
 - Created `projects/trakr-erp.html`, `projects/kesia-his.html`, `projects/bri-design-system.html`. Each page explains the product and embeds an interactive complete flow with UI screens, per-step interface states, and state rail using `assets/js/flows.js`.
 - Updated nav in existing detail pages (removed Flows, Work 03, CV 04).
-- QA: 10 project cards and 10 detail pages local links resolve, new detail flows switch states after click, no console errors, no mobile overflow 390px, no em dashes. Ready to push.
+- QA: 10 project cards and 10 detail pages local links resolve, new detail flows switch states after click, no console errors, no mobile overflow 390px, no em dashes.
+- Committed `0d29e95 feat: move flows into Work Project Showcase detail pages` and pushed `main`. Live Pages verified: home, Trakr/Kesia/BRI detail pages, flows.js, project.css all 200; home has Work Project Showcase and 10 `See Details` buttons, no standalone Flows section.
