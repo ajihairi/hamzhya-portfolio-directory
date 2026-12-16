@@ -16,7 +16,6 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 │   ├── internify-ai.html
 │   ├── figma-xml-to-ui.html
 │   ├── uteuk.html
-│   ├── gaung.html
 │   ├── semantic-naming.html
 │   ├── movie-swift.html
 │   └── personal-site.html
@@ -52,7 +51,7 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 ## Content sources
 
 - Career summary, experience, education, recognition: latest CV PDF (`assets/cv/Hamzhya-Hairy-Technical-Product-Manager-CV.pdf`, December 2026).
-- Project descriptions: README files / GitHub repositories for `internify-ai`, `figma-xml-to-ui`, `uteuk`, `gaung-landing-page`, `semanticnaming-propose`, `movie-swift`.
+- Project descriptions: README files / GitHub repositories for `internify-ai`, `figma-xml-to-ui`, `uteuk`, `semanticnaming-propose`, `movie-swift`.
 - Personal site: `https://hamzhya.hairy.web.id` (kept in directory even when temporarily unreachable).
 - Brand logo: Figma `CV-Hamzhya` file, node `1571-354`; colors: blue `#1a75ce`, navy `#13132b`, cyan `#42c6f2`, lime `#c8f03e`.
 - Illustrations: Humaaans flat assets (`standing-3.svg`, `sitting-2.svg`).

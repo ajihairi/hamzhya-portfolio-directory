@@ -3872,3 +3872,11 @@ html {
 .bri-states { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 3px; }
 .bri-states span { padding: 4px 6px; border: 1px solid var(--line-strong); background: var(--paper); font-family: var(--mono); font-size: 7px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
 .bri-states span:first-child { background: var(--acid); border-color: var(--border-strong); color: var(--on-acid); }
+
+.project-grid-single {
+  grid-template-columns: 1fr;
+}
+
+.project-grid-single .project-visual {
+  height: 220px;
+}

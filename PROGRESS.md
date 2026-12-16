@@ -39,7 +39,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 ## 2026-12-16 12:00 WIB
 
 - Recon done: located latest CV PDF (`~/Downloads/Hamzhya Hairy - Technical Product Manager CV.pdf` = Drive file), extracted text via PDFKit.
-- Confirmed project sources/data: `internify-ai` local at `~/works/cimb/internify-ai`, `figma-xml-to-ui` README, `uteuk` README/logo, `gaung-landing-page` README, Semantic Naming site, `movie-swift` repo, personal site link.
+- Confirmed project sources/data: `internify-ai` local at `~/works/cimb/internify-ai`, `figma-xml-to-ui` README, `uteuk` README/logo, Semantic Naming site, `movie-swift` repo, personal site link.
 - Excluded FilmViper and MovieDb per user instruction (only `movie-swift` for Mobile).
 - Design approved: recruiter-first, editorial-technical notebook, static HTML/CSS/JS, English content.
 - Created folder `/Users/hamzhya/works/career-ops-hq/hamzhya-portfolio-directory/` with asset structure, self-hosted fonts, `.nojekyll`, and latest CV copied to `assets/cv/Hamzhya-Hairy-Technical-Product-Manager-CV.pdf`.
@@ -68,8 +68,8 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 ## 2026-12-16 13:20 WIB
 
 - Built interactive `03 / Flows & states` homepage section with three case studies: Trakr ERP procure-to-pay, Kesia HIS back-office, BRI design system parity. Each has clickable flow steps, schema-style UI screen mockups, status/tone states, and a state rail.
-- Added seven project detail HTML pages under `projects/`: `internify-ai`, `figma-xml-to-ui`, `uteuk`, `gaung`, `semantic-naming`, `movie-swift`, `personal-site`. Cards now expose a `Project page` link while keeping external repos/docs/live links.
-- Scaffolded detail pages from local `~/works` sources and live screenshots: internify docs assets, figma preview PNG, uteuk logo, GAUNG and Semantic Naming live screenshots, movie-swift source theme/state details with CSS phone mock, personal-site browser mock. Common project CSS in `assets/css/project.css`; shared main.js made safe for relative nav links.
+- Added seven project detail HTML pages under `projects/`: `internify-ai`, `figma-xml-to-ui`, `uteuk`, `semantic-naming`, `movie-swift`, `personal-site`. Cards now expose a `Project page` link while keeping external repos/docs/live links.
+- Scaffolded detail pages from local `~/works` sources and live screenshots: internify docs assets, figma preview PNG, uteuk logo, Semantic Naming live screenshots, movie-swift source theme/state details with CSS phone mock, personal-site browser mock. Common project CSS in `assets/css/project.css`; shared main.js made safe for relative nav links.
 - Updated `Let's talk` in header and mobile nav (home + detail pages) to WhatsApp `https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile.`.
 - QA: all 7 detail pages return 200, no console errors, no broken images, dark default + light toggle works on detail pages, mobile 390px no horizontal overflow on home and all detail pages (added `.case-* min-width: 0` fix), flow tabs/steps update inspector and UI screen, all local links resolve.
 - Committed `b9578de feat: add project detail pages, flows showcase, and WhatsApp CTA` and pushed `main`. Live Pages verified: home, all detail pages, `flows.js`, `project.css`, and project images return HTTP 200; live home contains flows section, project page links, and WhatsApp CTA.
@@ -83,3 +83,9 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Updated nav in existing detail pages (removed Flows, Work 03, CV 04).
 - QA: 10 project cards and 10 detail pages local links resolve, new detail flows switch states after click, no console errors, no mobile overflow 390px, no em dashes.
 - Committed `0d29e95 feat: move flows into Work Project Showcase detail pages` and pushed `main`. Live Pages verified: home, Trakr/Kesia/BRI detail pages, flows.js, project.css all 200; home has Work Project Showcase and 10 `See Details` buttons, no standalone Flows section.
+
+## 2026-12-16 14:25 WIB
+
+- Removed GAUNG from the public portfolio repo (card, detail page, screenshots) and deleted its Upwork portfolio entry at user request to avoid exposing business details.
+- Updated AI Experiments grid to one full-width card (Semantic Naming) and fixed prev/next links on uteuk and semantic-naming detail pages.
+- Cleaned README and log references to the removed project.
