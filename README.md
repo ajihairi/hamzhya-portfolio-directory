@@ -1,6 +1,6 @@
-# Hamzhya Hairy — Portfolio Directory
+# Hamzhya Hairy - Portfolio Directory
 
-A hand-built, zero-framework portfolio for **Hamzhya Salsatinnov Hairy** — Technical Product Manager, AI systems builder, and product engineer.
+A hand-built, zero-framework portfolio for **Hamzhya Salsatinnov Hairy**, AI Product Manager, AI systems builder, and product engineer.
 
 Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build step.
 
@@ -10,11 +10,11 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 .
 ├── index.html                 # Single-page portfolio
 ├── assets/
-│   ├── css/styles.css         # Editorial-technical notebook design system
-│   ├── js/main.js             # Mobile nav, scroll reveal, active links, copy email
-│   ├── fonts/                 # Self-hosted Instrument Serif, Manrope, JetBrains Mono
-│   ├── img/favicon.svg
-│   └── cv/                    # Latest CV PDF (download)
+│   ├── css/styles.css         # Paper-editorial system, brand blue + lime
+│   ├── js/main.js             # Parallax, reveal, counters, tilt, spotlight, nav
+│   ├── fonts/                 # Poppins, Nunito Sans, JetBrains Mono
+│   ├── img/                   # Figma logo mark, favicon, OG card, illustrations
+│   └── cv/                    # Latest CV PDF (December 2026)
 ├── PROGRESS.md                # Timestamped build/work log for future sessions
 └── .nojekyll                  # Serve assets as-is on GitHub Pages
 ```
@@ -38,12 +38,16 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 
 ## Content sources
 
-- Career summary, experience, education, recognition: latest CV PDF (`assets/cv/Hamzhya-Hairy-Technical-Product-Manager-CV.pdf`).
+- Career summary, experience, education, recognition: latest CV PDF (`assets/cv/Hamzhya-Hairy-Technical-Product-Manager-CV.pdf`, December 2026).
 - Project descriptions: README files / GitHub repositories for `internify-ai`, `figma-xml-to-ui`, `uteuk`, `gaung-landing-page`, `semanticnaming-propose`, `movie-swift`.
-- Personal site: `https://hamzhya.hairy.web.id`
+- Personal site: `https://hamzhya.hairy.web.id` (kept in directory even when temporarily unreachable).
+- Brand logo: Figma `CV-Hamzhya` file, node `1571-354`; colors: blue `#1a75ce`, navy `#13132b`, cyan `#42c6f2`, lime `#c8f03e`.
+- Illustrations: Humaaans flat assets (`standing-3.svg`, `sitting-2.svg`).
 
 ## Notes
 
-- CV download uses the local PDF copy; Drive copy link is included as fallback.
+- CV download uses the local PDF copy; Drive copy link points to the latest December 2026 file.
 - AI experiment projects show landing-page links only; app code stays discreet.
 - `movie-swift` is the only mobile project listed here.
+- Portfolio Directory meta card removed from the public site per feedback.
+- No em dashes in public content.

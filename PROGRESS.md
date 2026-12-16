@@ -1,6 +1,21 @@
-# Progress Log — hamzhya-portfolio-directory
+# Progress Log - hamzhya-portfolio-directory
 
 Timestamped build/work log. New sessions: read this file first to see where the work stopped.
+
+## 2026-12-16 12:35 WIB
+
+- Design refresh round 2 (user feedback):
+  - Removed Portfolio Directory meta project card from AI Experiments.
+  - Removed all em dashes and en dashes from public content.
+  - Switched title font to Poppins, body font to Nunito Sans (self-hosted); kept JetBrains Mono for small labels.
+  - Re-themed to Figma logo colors: blue `#1a75ce`, navy `#13132b`, cyan `#42c6f2`, combined with existing lime `#c8f03e`.
+  - Extracted Figma logo node `1571-354` / `1571:389` / `1571:457`, recreated gradient mark as `assets/img/logo-mark.svg` and updated favicon.
+  - Added Humaaans flat illustrations from `/Users/hamzhya/Downloads/Flat Assets`: `standing-3.svg` (hero cutout), `sitting-2.svg` (CV section cutout).
+  - Added motion/life: scroll progress bar, parallax layers (hero orbs/sparks/cutouts/watermark), hero card 3D pointer tilt + spotlight, project card pointer spotlight, staggered project card reveal, animated lime marker on hero headline, count-up stats, marquee, reduced-motion fallbacks.
+  - Used UI/UX Pro Max skill search outputs (E-Ink/Paper, Scroll-Triggered Storytelling, parallax/motion rules, accessibility/reduced motion).
+  - Updated CV content to December 2026 version (AI Product Manager headline, AI competencies incl. LLM/RAG/prompt/evaluation/human-in-the-loop/governance, BRI end date Nov 2026), copied new PDF to `assets/cv/`, updated Drive link to new file `1VkrvVM52oQdZGqQI1HUNxCeBzL5k-bg2`.
+  - Kept personal site card (`hamzhya.hairy.web.id`) even though temporarily unreachable.
+- Next: regenerate OG card from new design, run final desktop/mobile QA, commit and push.
 
 ## 2026-12-16 12:00 WIB
 

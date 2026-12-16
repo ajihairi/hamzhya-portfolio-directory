@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Hamzhya Hairy logo">
+  <defs>
+    <linearGradient id="hsh-mark-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63dcf7"/>
+      <stop offset="0.42" stop-color="#2aa7e6"/>
+      <stop offset="0.72" stop-color="#1a75ce"/>
+      <stop offset="1" stop-color="#0d3a9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="19" fill="#14132d"/>
+  <g transform="translate(32.4 18.9) scale(0.19)" fill="url(#hsh-mark-gradient)">
+    <path d="M12.6316 0L29.4737 14.549V114.314L12.6316 99.4053V0Z"/>
+    <path d="M0 107.686L16.8421 122.235V222L0 207.451V107.686Z"/>
+    <path d="M63.1579 39.4902L80 51.9608V168.353L63.1579 151.725V39.4902Z"/>
+    <path d="M12.6316 66.3606L21.0526 51.9608L79.0266 85.0055L70.6055 99.4053L12.6316 66.3606Z"/>
+    <path d="M11.5261 166.474L3.10503 152.074L66.3949 116L74.816 130.4L11.5261 166.474Z"/>
+    <path d="M63.1579 59.4902L80 71.9608V188.353L63.1579 171.725V59.4902Z"/>
+  </g>
+</svg>
