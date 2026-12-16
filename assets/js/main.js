@@ -6,7 +6,8 @@
   const mobileNav = doc.getElementById('mobile-nav');
   const revealItems = doc.querySelectorAll('.reveal');
   const navLinks = Array.from(doc.querySelectorAll('.primary-nav a'));
-  const sections = navLinks
+  const hashLinks = navLinks.filter((link) => (link.getAttribute('href') || '').startsWith('#'));
+  const sections = hashLinks
     .map((link) => doc.querySelector(link.getAttribute('href')))
     .filter(Boolean);
   const copyButtons = doc.querySelectorAll('[data-copy]');
@@ -173,7 +174,7 @@
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const id = `#${entry.target.id}`;
-          navLinks.forEach((link) => {
+          hashLinks.forEach((link) => {
             link.classList.toggle('is-active', link.getAttribute('href') === id);
           });
         });

@@ -64,3 +64,12 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Only `hamzhya-portfolio-directory` was pushed; parent `career-ops-hq` repo untouched.
 - GitHub Pages build completed: live site, CSS, JS, fonts, CV PDF, and OG image all return HTTP 200.
 - New sessions: run `git -C ~/works/career-ops-hq/hamzhya-portfolio-directory status` and read this file + `README.md` first.
+
+## 2026-12-16 13:20 WIB
+
+- Built interactive `03 / Flows & states` homepage section with three case studies: Trakr ERP procure-to-pay, Kesia HIS back-office, BRI design system parity. Each has clickable flow steps, schema-style UI screen mockups, status/tone states, and a state rail.
+- Added seven project detail HTML pages under `projects/`: `internify-ai`, `figma-xml-to-ui`, `uteuk`, `gaung`, `semantic-naming`, `movie-swift`, `personal-site`. Cards now expose a `Project page` link while keeping external repos/docs/live links.
+- Scaffolded detail pages from local `~/works` sources and live screenshots: internify docs assets, figma preview PNG, uteuk logo, GAUNG and Semantic Naming live screenshots, movie-swift source theme/state details with CSS phone mock, personal-site browser mock. Common project CSS in `assets/css/project.css`; shared main.js made safe for relative nav links.
+- Updated `Let's talk` in header and mobile nav (home + detail pages) to WhatsApp `https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile.`.
+- QA: all 7 detail pages return 200, no console errors, no broken images, dark default + light toggle works on detail pages, mobile 390px no horizontal overflow on home and all detail pages (added `.case-* min-width: 0` fix), flow tabs/steps update inspector and UI screen, all local links resolve.
+- Pending in this batch: commit and push, then verify live Pages.

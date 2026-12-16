@@ -44,12 +44,13 @@
       <nav class="primary-nav" aria-label="Primary navigation">
         <a href="#about">01 / About</a>
         <a href="#experience">02 / Career</a>
-        <a href="#work">03 / Work</a>
-        <a href="#cv">04 / CV</a>
+        <a href="#flows">03 / Flows</a>
+        <a href="#work">04 / Work</a>
+        <a href="#cv">05 / CV</a>
       </nav>
 
       <div class="header-actions">
-        <a class="header-cta" href="mailto:hamzhyatinnov@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+        <a class="header-cta" href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk <span aria-hidden="true">↗</span></a>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/>
@@ -67,9 +68,10 @@
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
       <a href="#about">01 / About</a>
       <a href="#experience">02 / Career</a>
-      <a href="#work">03 / Work</a>
-      <a href="#cv">04 / CV</a>
-      <a href="mailto:hamzhyatinnov@gmail.com">Let’s talk ↗</a>
+      <a href="#flows">03 / Flows</a>
+      <a href="#work">04 / Work</a>
+      <a href="#cv">05 / CV</a>
+      <a href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk ↗</a>
     </nav>
   </header>
 
@@ -435,10 +437,136 @@
       </div>
     </section>
 
+
+    <section class="section flows-section" id="flows">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">03 / Flows &amp; states</p>
+          <h2 class="section-title">Complete flows, <span class="serif-accent">real states.</span></h2>
+          <p class="section-lede">Projects showcasing complete user flows, UI screens, and different interface states. Walk through the steps, watch the interface change, and inspect the states in between. Visuals are schematic recreations of shipped work; no client data is shown.</p>
+        </div>
+
+        <div class="flow-showcase reveal">
+          <div class="flow-tabs" role="tablist" aria-label="Product flow case studies">
+            <button class="flow-tab is-active" id="flow-tab-trakr" type="button" role="tab" aria-selected="true" aria-controls="flow-panel-trakr" data-flow="trakr">
+              <span class="flow-tab-index">01</span>
+              <span class="flow-tab-copy"><strong>Trakr ERP</strong><small>Procure-to-pay · multi-tenant SaaS</small></span>
+            </button>
+            <button class="flow-tab" id="flow-tab-kesia" type="button" role="tab" aria-selected="false" aria-controls="flow-panel-kesia" data-flow="kesia" tabindex="-1">
+              <span class="flow-tab-index">02</span>
+              <span class="flow-tab-copy"><strong>Kesia HIS</strong><small>Hospital back-office · 50+ hospitals</small></span>
+            </button>
+            <button class="flow-tab" id="flow-tab-bri" type="button" role="tab" aria-selected="false" aria-controls="flow-panel-bri" data-flow="bri" tabindex="-1">
+              <span class="flow-tab-index">03</span>
+              <span class="flow-tab-copy"><strong>BRI Design System</strong><small>Figma tokens to iOS production</small></span>
+            </button>
+          </div>
+
+          <div class="flow-panels">
+            <article class="flow-panel is-active" id="flow-panel-trakr" role="tabpanel" aria-labelledby="flow-tab-trakr" data-flow-panel="trakr">
+              <div class="flow-panel-head">
+                <div>
+                  <p class="mono-tag" data-flow-kicker>FLOW 01 / PROCURE TO PAY</p>
+                  <h3 data-flow-title>From requisition to posted vendor bill</h3>
+                </div>
+                <p class="flow-summary" data-flow-summary>Multi-level approvals, goods receipt, 3-way matching, and immutable audit trails in one continuous loop.</p>
+              </div>
+              <ol class="flow-steps" data-flow-steps aria-label="Flow steps"></ol>
+              <div class="flow-stage">
+                <div class="ui-window" data-flow-ui>
+                  <div class="ui-window-bar">
+                    <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="ui-window-title" data-ui-title>Trakr ERP / Procurement</span>
+                    <span class="ui-status" data-ui-status data-tone="neutral">Draft</span>
+                  </div>
+                  <div class="ui-body" data-ui-body></div>
+                </div>
+                <aside class="flow-inspector" data-flow-inspector>
+                  <p class="mono-tag">INTERFACE STATE</p>
+                  <div class="inspector-state"><span class="state-dot" aria-hidden="true"></span><span data-inspector-state>Draft</span></div>
+                  <h4 data-inspector-title>Requisition created</h4>
+                  <p data-inspector-desc></p>
+                  <div class="state-rail" data-state-rail aria-label="States in this flow"></div>
+                  <div class="inspector-foot">
+                    <span class="mono-tag">SCREEN TYPE</span>
+                    <span data-inspector-screen>Form + validation</span>
+                  </div>
+                </aside>
+              </div>
+            </article>
+
+            <article class="flow-panel" id="flow-panel-kesia" role="tabpanel" aria-labelledby="flow-tab-kesia" data-flow-panel="kesia" hidden>
+              <div class="flow-panel-head">
+                <div>
+                  <p class="mono-tag" data-flow-kicker>FLOW 02 / HOSPITAL BACK OFFICE</p>
+                  <h3 data-flow-title>From ward requisition to billing hand-off</h3>
+                </div>
+                <p class="flow-summary" data-flow-summary>Inventory, pharmacy warehouse, internal requisitions, and billing connected without manual hand-offs between departments.</p>
+              </div>
+              <ol class="flow-steps" data-flow-steps aria-label="Flow steps"></ol>
+              <div class="flow-stage">
+                <div class="ui-window" data-flow-ui>
+                  <div class="ui-window-bar">
+                    <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="ui-window-title" data-ui-title>Kesia HIS / Requisition</span>
+                    <span class="ui-status" data-ui-status data-tone="neutral">Draft</span>
+                  </div>
+                  <div class="ui-body" data-ui-body></div>
+                </div>
+                <aside class="flow-inspector" data-flow-inspector>
+                  <p class="mono-tag">INTERFACE STATE</p>
+                  <div class="inspector-state"><span class="state-dot" aria-hidden="true"></span><span data-inspector-state>Draft</span></div>
+                  <h4 data-inspector-title>Ward raises internal requisition</h4>
+                  <p data-inspector-desc></p>
+                  <div class="state-rail" data-state-rail aria-label="States in this flow"></div>
+                  <div class="inspector-foot">
+                    <span class="mono-tag">SCREEN TYPE</span>
+                    <span data-inspector-screen>Form + validation</span>
+                  </div>
+                </aside>
+              </div>
+            </article>
+
+            <article class="flow-panel" id="flow-panel-bri" role="tabpanel" aria-labelledby="flow-tab-bri" data-flow-panel="bri" hidden>
+              <div class="flow-panel-head">
+                <div>
+                  <p class="mono-tag" data-flow-kicker>FLOW 03 / DESIGN SYSTEM PARITY</p>
+                  <h3 data-flow-title>From Figma tokens to production iOS</h3>
+                </div>
+                <p class="flow-summary" data-flow-summary>Component standards and token parity across production iOS teams, including every interactive state before handoff.</p>
+              </div>
+              <ol class="flow-steps" data-flow-steps aria-label="Flow steps"></ol>
+              <div class="flow-stage">
+                <div class="ui-window" data-flow-ui>
+                  <div class="ui-window-bar">
+                    <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="ui-window-title" data-ui-title>BRI Design System / Tokens</span>
+                    <span class="ui-status" data-ui-status data-tone="info">Synced</span>
+                  </div>
+                  <div class="ui-body" data-ui-body></div>
+                </div>
+                <aside class="flow-inspector" data-flow-inspector>
+                  <p class="mono-tag">INTERFACE STATE</p>
+                  <div class="inspector-state"><span class="state-dot" aria-hidden="true"></span><span data-inspector-state>Synced</span></div>
+                  <h4 data-inspector-title>Figma design tokens</h4>
+                  <p data-inspector-desc></p>
+                  <div class="state-rail" data-state-rail aria-label="States in this flow"></div>
+                  <div class="inspector-foot">
+                    <span class="mono-tag">SCREEN TYPE</span>
+                    <span data-inspector-screen>Token map</span>
+                  </div>
+                </aside>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="work">
       <div class="shell">
         <div class="section-head reveal">
-          <p class="section-index">03 / Selected work</p>
+          <p class="section-index">04 / Selected work</p>
           <h2 class="section-title">Open source, <span class="serif-accent">shipped proof.</span></h2>
           <p class="section-lede">Tools I maintain, experiments I publish, and products I’ve shipped. Some AI projects show only the public landing page. The app code stays discreet.</p>
         </div>
@@ -467,6 +595,7 @@
                   <span>AI Agents</span><span>CLI</span><span>Open Source</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/internify-ai.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://github.com/ajihairi/internify-ai" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
                   <a href="https://ajihairi.github.io/internify-ai/" target="_blank" rel="noopener">Docs <span aria-hidden="true">↗</span></a>
                 </div>
@@ -490,6 +619,7 @@
                   <span>Agent Skills</span><span>Design to Code</span><span>SwiftUI</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/figma-xml-to-ui.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://github.com/ajihairi/figma-xml-to-ui" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
@@ -515,6 +645,7 @@
                   <span>Obsidian</span><span>Knowledge Graph</span><span>CLI</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/uteuk.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://github.com/rezkyahairy/uteuk" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
                   <a href="https://rezkyahairy.github.io/uteuk/" target="_blank" rel="noopener">Docs <span aria-hidden="true">↗</span></a>
                 </div>
@@ -551,6 +682,7 @@
                   <span>AI Video</span><span>Local-first</span><span>macOS</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/gaung.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://gaung-one.vercel.app/#alur" target="_blank" rel="noopener">Live landing page <span aria-hidden="true">↗</span></a>
                   <a href="https://github.com/ajihairi/gaung-landing-page" target="_blank" rel="noopener">Landing repo <span aria-hidden="true">↗</span></a>
                 </div>
@@ -573,6 +705,7 @@
                   <span>Design Tokens</span><span>Presentation</span><span>Frontend</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/semantic-naming.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://semanticnaming.vercel.app/" target="_blank" rel="noopener">Live site <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
@@ -609,6 +742,7 @@
                   <span>Swift</span><span>SwiftUI</span><span>VIPER</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/movie-swift.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://github.com/ajihairi/movie-swift" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
@@ -637,6 +771,7 @@
                   <span>Personal Site</span><span>Portfolio</span>
                 </div>
                 <div class="project-links">
+                  <a href="projects/personal-site.html">Project page <span aria-hidden="true">↗</span></a>
                   <a href="https://hamzhya.hairy.web.id" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
@@ -651,7 +786,7 @@
       <img class="cv-cutout parallax" data-speed="0.07" src="assets/img/illustrations/sitting-2.svg" alt="" aria-hidden="true">
       <div class="shell cv-grid">
         <div class="cv-copy reveal">
-          <p class="section-index section-index-light">04 / Curriculum vitae</p>
+          <p class="section-index section-index-light">05 / Curriculum vitae</p>
           <h2 class="cv-title">Have a role that <span class="serif-accent serif-accent-light">fits?</span></h2>
           <p class="cv-lede">Take the latest PDF with you. It covers the full career history, selected outcomes, and the AI tooling I ship on the side.</p>
           <div class="cv-actions">
@@ -713,5 +848,6 @@
   </footer>
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/flows.js"></script>
 </body>
 </html>
