@@ -105,3 +105,10 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added short experience summary entry under Product Manager & Design Engineer (PT Inari): iOS Developer, Skandasoft Solution, OCTO Mobile - CIMB Niaga, Jul 2026 - Present.
 - Created `projects/cimb-octo-mobile.html` summarizing iOS work from ~/works/cimb specs: ApplyCCETB, ApplyCNAF, CLI, SwiftUI/UIKit, localization, API integration, and screen/state flows.
 - Switched Work Project Showcase grid to 2-column for 4 cards.
+
+## 2026-12-17 15:00 WIB
+
+- Added `design.html` visual design portfolio page with five design case studies: Kesia HIS, BRI Design System, OCTO Mobile - CIMB Niaga, Semantic Naming, Trakr ERP, plus design principles and capabilities.
+- Added `assets/css/design.css` and generated design showcase covers in `assets/img/design/`.
+- Added `03 / Design` to primary and mobile nav on homepage and all detail pages; renumbered Work to 04 and CV to 05; added Design portfolio link on homepage hero links.
+- Purpose: give design work a clearer, more artistic front door for design opportunities, separate from the engineering-flavored project directory.

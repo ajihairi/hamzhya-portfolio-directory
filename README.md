@@ -9,6 +9,7 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 ```text
 .
 ├── index.html                 # Single-page portfolio
+├── design.html                # Visual design portfolio page
 ├── projects/                  # Eleven dedicated project detail pages
 │   ├── cimb-octo-mobile.html  # Enterprise iOS work: OCTO Mobile - CIMB Niaga
 │   ├── trakr-erp.html         # Work Project Showcase: interactive flow, screens, states
@@ -64,6 +65,7 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 - `movie-swift` is the only mobile project listed here.
 - Portfolio Directory meta card removed from the public site per feedback.
 - No em dashes in public content.
+- `design.html` is a visual-first design portfolio page for UI/UX, product flows, interface states, and design systems, linked as `03 / Design` in the navigation.
 - Work section includes a **Work Project Showcase** group above AI Experiments with four product items: OCTO Mobile - CIMB Niaga, Trakr ERP, Kesia HIS, and BRI Design System. Each card has a primary-colored **See Details** button.
 - Interactive complete flow, UI screen schematic, and interface states live inside the relevant project detail pages; there is no standalone Flows section on the homepage.
 - Every project card links to its own HTML detail page under `projects/`; external repo/docs/live links remain as secondary links.
