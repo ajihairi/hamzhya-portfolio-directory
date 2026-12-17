@@ -112,3 +112,5 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added `assets/css/design.css` and generated design showcase covers in `assets/img/design/`.
 - Added `03 / Design` to primary and mobile nav on homepage and all detail pages; renumbered Work to 04 and CV to 05; added Design portfolio link on homepage hero links.
 - Purpose: give design work a clearer, more artistic front door for design opportunities, separate from the engineering-flavored project directory.
+
+- Committed `bbb1bc5 feat: add design portfolio page` and pushed `main`; live `/design.html`, CIMB detail page, design CSS and cover images return HTTP 200. Design nav link active; no console errors; no horizontal overflow on desktop or mobile; light/dark toggle works.
