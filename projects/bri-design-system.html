@@ -119,6 +119,7 @@
             <h3>Links</h3>
             
             <div class="case-link-list">
+              <a href="#ux-standards"><span>UX standards</span><span>↓</span></a>
               <a href="../index.html#work"><span>All projects</span><span>→</span></a>
               <a href="../index.html#experience"><span>Career log</span><span>→</span></a>
             </div>
@@ -135,6 +136,122 @@
       </div>
     </section>
     
+    <section class="case-section" id="ux-standards">
+      <div class="shell">
+        <div class="section-head reveal">
+          <p class="section-index">UX standardization sections</p>
+          <h2 class="section-title" style="font-size:clamp(2rem,3.6vw,3rem);max-width:22ch">Rules that keep every flow <span class="serif-accent">consistent.</span></h2>
+          <p class="section-lede">Not screens. Reusable behavior sections that document how components should act across flows: floating help placement, failed balance loading, receipt details, confirmation do's and don'ts, scroll behavior, and back navigation. The last board shows how the rules show up in the BRImo Timor Leste homepage flow.</p>
+        </div>
+
+        <nav class="bri-ux-index reveal" aria-label="UX standardization sections">
+          <a href="#ux-floating">01 Floating help</a>
+          <a href="#ux-balance">02 Load balance</a>
+          <a href="#ux-receipt">03 Receipt details</a>
+          <a href="#ux-confirmation">04 Confirmation behavior</a>
+          <a href="#ux-homepage">05 Homepage BRImo TL</a>
+        </nav>
+
+        <div class="bri-ux-stack">
+          <article class="bri-ux-card reveal" id="ux-floating">
+            <div class="bri-ux-card-head">
+              <div>
+                <span class="bri-ux-num">01 / Floating help</span>
+                <h3>Floating rules for FAB Help Center</h3>
+              </div>
+              <p>A dedicated floating area protects the help entry point from colliding with content and primary actions. Invalid placements automatically bounce back into the safe area.</p>
+            </div>
+            <div class="bri-ux-board">
+              <img src="../assets/img/projects/bri-ux/01-floating-fab-help-center.png" alt="Floating help button rules showing allowed floating area and forbidden positions that automatically bounce back" loading="lazy">
+            </div>
+            <div class="bri-ux-notes">
+              <div class="bri-ux-note"><span>Can</span><p>Place the help FAB in the bottom-right floating area, above the primary CTA button.</p></div>
+              <div class="bri-ux-note"><span>Cannot</span><p>Overlap content, info icons, or primary actions. Out-of-area placements bounce automatically.</p></div>
+              <div class="bri-ux-note"><span>Why it matters</span><p>Help stays present and predictable without stealing taps from the main action.</p></div>
+            </div>
+          </article>
+
+          <article class="bri-ux-card reveal" id="ux-balance">
+            <div class="bri-ux-card-head">
+              <div>
+                <span class="bri-ux-num">02 / Loading &amp; failed states</span>
+                <h3>Load balance while failed to load balance</h3>
+              </div>
+              <p>When a balance request fails, the row fails inline with an explicit message and retry control. The rest of the source-of-fund selector stays usable instead of showing a blocking error.</p>
+            </div>
+            <div class="bri-ux-board">
+              <img src="../assets/img/projects/bri-ux/02-load-balance-failed-state.png" alt="Source of fund sheet showing inline failed balance state with retry while other account balances remain visible" loading="lazy">
+            </div>
+            <div class="bri-ux-notes">
+              <div class="bri-ux-note"><span>Inline error</span><p>Show the failed balance state on the affected row with a clear message and retry affordance.</p></div>
+              <div class="bri-ux-note"><span>Independent rows</span><p>Keep other source-of-fund rows loading and selectable so one failure never blocks the flow.</p></div>
+              <div class="bri-ux-note"><span>Consistent sheet state</span><p>After retry, the sheet reflects the new state and the main detail screen stays in sync.</p></div>
+            </div>
+          </article>
+
+          <article class="bri-ux-card reveal" id="ux-receipt">
+            <div class="bri-ux-card-head">
+              <div>
+                <span class="bri-ux-num">03 / Receipt interaction</span>
+                <h3>Detail on Receipt</h3>
+              </div>
+              <p>Receipt details reveal on demand. Expanding a receipt adds the full transaction fields, scrolling behavior keeps actions reachable, and a full-screen variant handles long receipts.</p>
+            </div>
+            <div class="bri-ux-board">
+              <img src="../assets/img/projects/bri-ux/03-detail-on-receipt.png" alt="Receipt detail behavior: expandable detail transfer, scroll behavior, and full screen receipt variant" loading="lazy">
+            </div>
+            <div class="bri-ux-notes">
+              <div class="bri-ux-note"><span>View detail on receipt</span><p>Start compact, then reveal reference number, transfer type, notes, amount, and admin fee inline.</p></div>
+              <div class="bri-ux-note"><span>Scroll behavior</span><p>When details expand, scrolling keeps the context and dismiss control easy to reach.</p></div>
+              <div class="bri-ux-note"><span>Full-screen receipt</span><p>Long receipts can move to a full-screen view with details visible and the bottom action pinned.</p></div>
+            </div>
+          </article>
+
+          <article class="bri-ux-card reveal" id="ux-confirmation">
+            <div class="bri-ux-card-head">
+              <div>
+                <span class="bri-ux-num">04 / Confirmation patterns</span>
+                <h3>Confirmation behavior: Do's &amp; Don'ts</h3>
+              </div>
+              <p>Five rules keep transaction confirmation screens predictable across the app, so layout, naming, and navigation decisions are reviewed the same way in every flow.</p>
+            </div>
+            <div class="bri-ux-board">
+              <img src="../assets/img/projects/bri-ux/04-confirmation-behavior.png" alt="Confirmation behavior documentation do's and don'ts: header scroll behavior, transaction details layout, multiline notes alignment, source of fund account naming, back navigation behavior" loading="lazy">
+            </div>
+            <div class="bri-ux-notes">
+              <div class="bri-ux-note"><span>Header scroll behavior</span><p>Keep top corners rounded and persistent as content scrolls under the header.</p></div>
+              <div class="bri-ux-note"><span>Details layout</span><p>Use an additional notes divider between the total amount and extra fee rows.</p></div>
+              <div class="bri-ux-note"><span>Multiline notes</span><p>Top-align the label with the first line when note content wraps.</p></div>
+              <div class="bri-ux-note"><span>Account naming</span><p>Prioritize the account alias, then the account holder name when no alias exists.</p></div>
+              <div class="bri-ux-note"><span>Back navigation</span><p>Confirm before discarding changes and return to the correct previous screen.</p></div>
+            </div>
+          </article>
+
+          <article class="bri-ux-card reveal" id="ux-homepage">
+            <div class="bri-ux-card-head">
+              <div>
+                <span class="bri-ux-num">05 / Case implementation</span>
+                <h3>Homepage BRImo Timor Leste</h3>
+              </div>
+              <p>How the rules show up in a real homepage flow: logout confirmation, activity history, accounts overview, and the reusable states the home screen needs across loading, empty, privacy, and notification states.</p>
+            </div>
+            <div class="bri-ux-board">
+              <div class="bri-ux-scroll">
+                <img src="../assets/img/projects/bri-ux/05-brimo-timor-leste-homepage-flow.png" alt="Homepage BRImo Timor Leste flow board: logout confirmation, activity history, accounts overview, interaction scrolling, show saldo, transaction empty, and notification indicator states" loading="lazy">
+              </div>
+            </div>
+            <div class="bri-ux-notes">
+              <div class="bri-ux-note"><span>Logout flow</span><p>Homepage opens a confirmation sheet with Logout and Cancel. Cancel returns to the home screen without losing context.</p></div>
+              <div class="bri-ux-note"><span>Activity</span><p>Latest activity or See All opens Activity History with transfer rows, amounts, and status labels.</p></div>
+              <div class="bri-ux-note"><span>Accounts overview</span><p>Tap an account card to open Accounts Overview; the account info sheet exposes copyable account values.</p></div>
+              <div class="bri-ux-note"><span>Homepage states</span><p>Interaction scrolling, show or hide saldo, empty transaction list, and notification indicator handled on the same screen.</p></div>
+              <div class="bri-ux-note"><span>Full board</span><p><a class="bri-ux-download" href="../assets/img/projects/bri-ux/05-brimo-timor-leste-homepage-flow.png" target="_blank" rel="noopener">Open high-res PNG ↗</a></p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="case-section is-alt" id="flow">
       <div class="shell">
         <div class="section-head reveal" style="margin-bottom:22px">

@@ -145,6 +145,24 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - QA on `projects/movie-explore-design.html` and `design.html`: no console errors, no horizontal overflow at 1440px and 390px, light/dark themes work, real screenshots lazy-load correctly, all local links resolve.
 - Pending next: enhance remaining work detail pages to be more visual-first (BRI and CIMB enhancement skipped for now, keep as is).
 
+## 2026-12-17 - CIMB portfolio export plan (15 screens, 5 per feature)
+
+- CCETB: 01 Application Information, 02 Product Selection, 03 Member Information (co-brand), 04 Summary, 05 Receipt. Optional swap: Source of Funds instead of Member Information.
+- CNAF: 01 Landing Page, 02 Select Model, 03 Simulation, 04 Customer Info / Address, 05 Summary or Receipt.
+- CLI: 01 Entry CTA (Manage Card / My Account), 02 Main Form (TCL/PCL options, amount, period/date), 03 TnC / Disclosure, 04 Summary, 05 Receipt.
+- Export PNG @2x with consistent frame size, no Figma editor chrome, redacted/dummy data. File naming: `ccetb-01-application-info.png` etc. Screens will be exported later by user, then processed into `assets/img/projects/cimb/` and added to the CIMB case page.
+
 ## 2026-12-17 16:50 WIB
 
 - Moved the Mobile & Personal project group above AI Experiments in index.html, keeping Work Project Showcase first. Verified desktop and mobile with no console errors or overflow.
+
+## 2026-12-17 17:15 WIB
+
+- Added BRI UX standardization sections showcase to `projects/bri-design-system.html` (`#ux-standards`): 4 visual rule boards copied to `assets/img/projects/bri-ux/`:
+  - `01-floating-fab-help-center.png` (floating help FAB rules)
+  - `02-load-balance-failed-state.png` (load balance while failed to load balance)
+  - `03-detail-on-receipt.png` (detail on receipt, scroll behavior, full screen receipt)
+  - `04-confirmation-behavior.png` (confirmation behavior do's and don'ts: header scroll, transaction details layout, multiline notes alignment, account naming, back navigation)
+- Added BRI UX section CSS in `assets/css/project.css`, anchor nav, and updated BRI card copy in `design.html`.
+- Added fifth BRI section `#ux-homepage` ("Homepage BRImo Timor Leste") below the UX rules: flow board copied to `assets/img/projects/bri-ux/05-brimo-timor-leste-homepage-flow.png`, with notes for logout confirmation, activity history, accounts overview, homepage states, and a link to open the high-res board. Wide board uses a horizontal scroll container with `min-width: 1500px` so text stays readable on desktop and mobile.
+- QA on BRI page desktop and mobile: no console errors, no horizontal page overflow, all 5 boards load, anchors resolve.
