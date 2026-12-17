@@ -128,3 +128,10 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Updated Movie Explore (movie-swift) project card and detail page from current project docs and screenshots at ~/works/hamzhya-movies/movie-project and ~/works/film-viper/docs.
 - Card now reflects UIKit + XIB + VIPER stack; detail page includes real 6 simulator screenshots, Figma design link, features, VIPER architecture, design system, API layer, migration story (SwiftUI -> UIKit + XIB), testing, and interface states.
 - Copied resized screenshots into assets/img/projects/movie-swift/.
+
+## 2026-12-17 16:10 WIB
+
+- Cropped YELO.png into five original design sections (hero + value props, lifestyle, how it works, pricing plans, app CTA + footer) into assets/img/projects/yelo/.
+- Added YELO Mobile as Work Project Showcase card after OCTO Mobile - CIMB Niaga (before Trakr ERP) with See Details button.
+- Created projects/yelo-mobile.html with visual design case study, brief, design choices, user flow, and all five cropped sections.
+- Added YELO Mobile to design.html visual design portfolio grid as a wide feature card.

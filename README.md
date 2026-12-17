@@ -12,6 +12,7 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 ├── design.html                # Visual design portfolio page
 ├── projects/                  # Eleven dedicated project detail pages
 │   ├── cimb-octo-mobile.html  # Enterprise iOS work: OCTO Mobile - CIMB Niaga
+│   ├── yelo-mobile.html       # Visual design: YELO Mobile landing page
 │   ├── trakr-erp.html         # Work Project Showcase: interactive flow, screens, states
 │   ├── kesia-his.html         # Work Project Showcase: interactive flow, screens, states
 │   ├── bri-design-system.html # Work Project Showcase: interactive flow, screens, states
