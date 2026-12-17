@@ -10,7 +10,7 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 .
 ├── index.html                 # Single-page portfolio
 ├── design.html                # Visual design portfolio page
-├── projects/                  # Eleven dedicated project detail pages
+├── projects/                  # Twelve dedicated project detail pages
 │   ├── cimb-octo-mobile.html  # Enterprise iOS work: OCTO Mobile - CIMB Niaga
 │   ├── yelo-mobile.html       # Visual design: YELO Mobile landing page
 │   ├── trakr-erp.html         # Work Project Showcase: interactive flow, screens, states
@@ -20,6 +20,7 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 │   ├── figma-xml-to-ui.html
 │   ├── uteuk.html
 │   ├── semantic-naming.html
+│   ├── movie-explore-design.html # Mobile design showcase: Movie Explore design system & screens
 │   ├── movie-swift.html
 │   └── personal-site.html
 ├── assets/

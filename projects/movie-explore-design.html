@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Explore - Mobile Design &amp; Design System | Hamzhya Salsatinnov Hairy</title>
+  <meta name="description" content="Movie Explore mobile design showcase: flat-light visual system, tokens, components, icons, wireframes, and shipped iOS screens.">
+  <meta name="author" content="Hamzhya Salsatinnov Hairy">
+  <meta name="theme-color" content="#0b1020">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hsh-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Movie Explore - Mobile Design &amp; Design System | Hamzhya Salsatinnov Hairy">
+  <meta property="og:description" content="Movie Explore mobile design showcase: flat-light visual system, tokens, components, icons, wireframes, and shipped iOS screens.">
+  <meta property="og:image" content="https://ajihairi.github.io/hamzhya-portfolio-directory/assets/img/design/movie-explore.png">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+  <link rel="stylesheet" href="../assets/css/movie-explore.css">
+</head>
+<body class="project-page movie-case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Hamzhya Salsatinnov Hairy - home">
+        <img class="brand-logo" src="../assets/img/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text"><span class="brand-blue">HAMZHYA</span> <span class="brand-navy">HAIRY</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">01 / About</a>
+        <a href="../index.html#experience">02 / Career</a>
+        <a href="../design.html">03 / Design</a>
+        <a href="../index.html#work">04 / Work</a>
+        <a href="../index.html#cv">05 / CV</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta" href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="../index.html#about">01 / About</a>
+      <a href="../index.html#experience">02 / Career</a>
+      <a href="../design.html">03 / Design</a>
+      <a href="../index.html#work">04 / Work</a>
+      <a href="../index.html#cv">05 / CV</a>
+      <a href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="me-hero">
+      <div class="shell">
+        <a class="case-back" href="../design.html">← Back to design portfolio</a>
+        <div class="me-hero-grid">
+          <div class="me-hero-copy reveal">
+            <p class="me-kicker">Mobile Design / iOS app + design system</p>
+            <h1 class="me-title">Movie <span>Explore</span></h1>
+            <p class="me-tagline">A flat-light cinema guide, shaped by one poster-first system.</p>
+            <p class="me-summary">A mobile movie discovery experience for browsing 19 official genres, comparing ratings, reading reviews, searching posters, and watching trailers. The visual system is intentionally quiet: white canvas, navy type, lime action, and imagery that does the talking.</p>
+            <div class="me-hero-links">
+              <a class="btn btn-primary" href="https://www.figma.com/design/eLLCCGC0fduZF5CJWyo6DK/Movie-Explore-Design?node-id=0-1" target="_blank" rel="noopener">Figma design <span class="btn-icon" aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="movie-swift.html">Technical case <span class="btn-icon" aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="https://github.com/ajihairi/movie-swift" target="_blank" rel="noopener">GitHub <span class="btn-icon" aria-hidden="true">↗</span></a>
+            </div>
+            <div class="me-meta">
+              <div class="me-meta-item"><span>Role</span><strong>Product Designer &amp; iOS Developer</strong></div>
+              <div class="me-meta-item"><span>Platform</span><strong>iOS 17 · UIKit + XIB</strong></div>
+              <div class="me-meta-item"><span>Scope</span><strong>6 screens · 19 genre categories</strong></div>
+              <div class="me-meta-item"><span>Year</span><strong>2026</strong></div>
+            </div>
+          </div>
+          <div class="me-hero-stage reveal" style="--delay: 120ms">
+            <div class="me-device-row">
+              <div class="me-device is-left"><img src="../assets/img/projects/movie-swift/01-genres-grid.png" alt="Movie Explore genres grid screen"></div>
+              <div class="me-device is-center"><img src="../assets/img/projects/movie-swift/04-movie-detail.png" alt="Movie Explore movie detail screen"></div>
+              <div class="me-device is-right"><img src="../assets/img/projects/movie-swift/03-movies-grid.png" alt="Movie Explore movies grid screen"></div>
+            </div>
+            <span class="me-float-badge is-rating"><em>★</em> 8.4 · Spider-Man</span>
+            <span class="me-float-badge is-tokens">402 × 874 · UIKit</span>
+            <div class="me-hero-palette" aria-hidden="true">
+              <i style="background:#b3c739"></i><i style="background:#0963db"></i><i style="background:#001e42"></i><i style="background:#4061ab"></i><i style="background:#dcdcdc"></i><i style="background:#fbfeff"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="me-marquee" aria-hidden="true">
+      <div class="me-marquee-row">
+        <span>Flat light</span><span>Poster first</span><span>Lime · Navy · Steel blue</span><span>19 movie genres</span><span>Token driven</span><span>6 shipped screens</span>
+        <span>Flat light</span><span>Poster first</span><span>Lime · Navy · Steel blue</span><span>19 movie genres</span><span>Token driven</span><span>6 shipped screens</span>
+      </div>
+    </div>
+
+    <section class="me-section">
+      <div class="shell">
+        <div class="me-section-head reveal">
+          <p class="section-index">01 / Art direction</p>
+          <h2 class="me-section-title">Bright canvas. <span class="serif-accent">Cinematic image.</span> Calm chrome.</h2>
+          <p class="me-section-lede">The interface gets out of the way of the posters. Navigation is small and predictable; ratings, titles, and metadata sit close to the image so browsing feels immediate.</p>
+        </div>
+        <div class="me-direction-grid">
+          <article class="me-direction-card reveal">
+            <div>
+              <span class="num">01</span>
+              <h3>Flat light surface</h3>
+              <p>White background, thin grey borders, no heavy elevation. Hierarchy comes from type scale, spacing, and one lime accent.</p>
+            </div>
+            <div class="me-direction-visual me-dv-flat">
+              <b>Explore Genres</b>
+              <i></i>
+              <span>19 Kategori</span>
+            </div>
+          </article>
+          <article class="me-direction-card reveal" style="--delay: 80ms">
+            <div>
+              <span class="num">02</span>
+              <h3>Poster-first cards</h3>
+              <p>Imagery fills rounded cards. A dark scrim carries the title, year, and votes so every poster stays readable.</p>
+            </div>
+            <div class="me-direction-visual me-dv-poster">
+              <span class="tag">★ 8.4</span>
+              <div class="title">Spider-Man: Brand New Day</div>
+            </div>
+          </article>
+          <article class="me-direction-card reveal" style="--delay: 160ms">
+            <div>
+              <span class="num">03</span>
+              <h3>Token-driven system</h3>
+              <p>Color, type, spacing, radius, and border tokens are shared by UIKit views, cells, and XIB layouts.</p>
+            </div>
+            <div class="me-direction-visual me-dv-tokens">
+              <i style="background:#b3c739"></i><i style="background:#0963db"></i><i style="background:#001e42"></i><i style="background:#4061ab"></i>
+              <b>color · type · space · radius</b>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="me-section is-alt" id="system">
+      <div class="shell">
+        <div class="me-section-head reveal">
+          <p class="section-index">02 / Design system</p>
+          <h2 class="me-section-title">Tokens, type, and <span class="serif-accent">components.</span></h2>
+          <p class="me-section-lede">A compact foundation built for a small screen: 11 color roles, a 9-step type scale, 8 to 16 point radii, and reusable controls that stay consistent across every screen.</p>
+        </div>
+
+        <div class="me-system-grid">
+          <article class="me-panel is-palette reveal">
+            <div class="me-panel-head"><h3>Color palette</h3><span>11 tokens</span></div>
+            <div class="me-swatches">
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#ffffff;border-bottom:1px solid #dcdcdc"></div><div class="me-swatch-meta"><span class="me-swatch-name">Background</span><span class="me-swatch-hex">#FFFFFF</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#fbfeff"></div><div class="me-swatch-meta"><span class="me-swatch-name">Review surface</span><span class="me-swatch-hex">#FBFEFF</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#b3c739"></div><div class="me-swatch-meta"><span class="me-swatch-name">Primary</span><span class="me-swatch-hex">#B3C739</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#0963db"></div><div class="me-swatch-meta"><span class="me-swatch-name">Secondary</span><span class="me-swatch-hex">#0963DB</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#001e42"></div><div class="me-swatch-meta"><span class="me-swatch-name">Text primary</span><span class="me-swatch-hex">#001E42</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#4061ab"></div><div class="me-swatch-meta"><span class="me-swatch-name">Text secondary</span><span class="me-swatch-hex">#4061AB</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#dcdcdc"></div><div class="me-swatch-meta"><span class="me-swatch-name">Inactive surface</span><span class="me-swatch-hex">#DCDCDC</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#f2f2f2"></div><div class="me-swatch-meta"><span class="me-swatch-name">Border</span><span class="me-swatch-hex">#DCDCDC</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#646464"></div><div class="me-swatch-meta"><span class="me-swatch-name">Disabled ink</span><span class="me-swatch-hex">#646464</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#d32f2f"></div><div class="me-swatch-meta"><span class="me-swatch-name">Alert</span><span class="me-swatch-hex">#D32F2F</span></div></div>
+              <div class="me-swatch"><div class="me-swatch-color" style="background:#ffffff;border-bottom:1px solid #dcdcdc"></div><div class="me-swatch-meta"><span class="me-swatch-name">Surface</span><span class="me-swatch-hex">#FFFFFF</span></div></div>
+            </div>
+          </article>
+
+          <article class="me-panel is-type reveal" style="--delay: 80ms">
+            <div class="me-panel-head"><h3>Typography</h3><span>Display to badge</span></div>
+            <div class="me-type-rows">
+              <div class="me-type-row"><span class="me-type-sample me-type-display">Explore Genres</span><span class="me-type-spec">Display · 32 / 38</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-title">Movie Title</span><span class="me-type-spec">Title · 24 / 30</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-section">Section Title</span><span class="me-type-spec">Section · 18 / 22</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-card">Poster &amp; card title</span><span class="me-type-spec">Card · 15 / 18</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-body">Body text for descriptions</span><span class="me-type-spec">Body · 15 / 22</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-label">Genre · Sort · Apply</span><span class="me-type-spec">Label · 11 / 14 · 1.2</span></div>
+              <div class="me-type-row"><span class="me-type-sample me-type-badge">★ 8.4 rating badge</span><span class="me-type-spec">Badge · 10 / 12</span></div>
+            </div>
+          </article>
+
+          <article class="me-panel is-metrics reveal">
+            <div class="me-panel-head"><h3>Space &amp; radius</h3><span>4pt grid</span></div>
+            <div class="me-metrics-row">
+              <div class="me-metric"><div><span>xs</span><b>4</b></div><i class="me-metric-bar" style="width:10px"></i></div>
+              <div class="me-metric"><div><span>sm</span><b>8</b></div><i class="me-metric-bar" style="width:14px"></i></div>
+              <div class="me-metric"><div><span>md</span><b>12</b></div><i class="me-metric-bar" style="width:18px"></i></div>
+              <div class="me-metric"><div><span>lg</span><b>16</b></div><i class="me-metric-bar" style="width:22px"></i></div>
+              <div class="me-metric"><div><span>xl</span><b>20</b></div><i class="me-metric-bar" style="width:26px"></i></div>
+              <div class="me-metric"><div><span>xxl</span><b>24</b></div><i class="me-metric-bar" style="width:30px"></i></div>
+              <div class="me-metric"><div><span>Radius S</span><b>8</b></div><i class="me-metric-bar" style="width:12px;background:#0963db"></i></div>
+              <div class="me-metric"><div><span>Radius card</span><b>12</b></div><i class="me-metric-bar" style="width:16px;background:#0963db"></i></div>
+              <div class="me-metric"><div><span>Radius large</span><b>16</b></div><i class="me-metric-bar" style="width:20px;background:#0963db"></i></div>
+              <div class="me-metric"><div><span>Border</span><b>1</b></div><i class="me-metric-bar" style="width:6px;background:#4061ab"></i></div>
+            </div>
+          </article>
+
+          <article class="me-panel is-controls reveal" style="--delay: 80ms">
+            <div class="me-panel-head"><h3>Controls</h3><span>Buttons · chips · navigation</span></div>
+            <div class="me-app-surface">
+              <div class="me-app-row">
+                <span class="me-app-back" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span>
+                <span class="me-app-chip is-selected"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg>List</span>
+                <span class="me-app-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v16M8 4l-3 3M8 4l3 3M16 20V4M16 20l-3-3M16 20l3-3"/></svg>A-Z</span>
+                <span class="me-app-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Genre filter</span>
+              </div>
+              <div class="me-app-row">
+                <span class="me-app-pill">19 Kategori</span>
+                <span class="me-app-pill">61</span>
+                <span class="me-app-info-chip">Adventure</span>
+                <span class="me-app-info-chip">Science Fiction</span>
+                <span class="me-app-info-chip">Action</span>
+              </div>
+              <div class="me-app-row">
+                <div class="me-app-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search movies</div>
+                <span class="me-app-btn is-outline">All reviews</span>
+              </div>
+              <div class="me-app-row">
+                <span class="me-app-btn">Apply</span>
+                <span class="me-app-btn is-small">Retry</span>
+                <span style="font-family:var(--mono);font-size:8px;letter-spacing:.08em;color:#4061ab;text-transform:uppercase;margin-left:auto">◌ Loading...</span>
+              </div>
+              <div class="me-app-tabbar">
+                <div class="me-app-tab is-selected">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>
+                  Genres
+                </div>
+                <div class="me-app-tab">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+                  Search
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="me-panel is-components reveal">
+            <div class="me-panel-head"><h3>Cards &amp; content</h3><span>Poster · genre · review</span></div>
+            <div class="me-component-board">
+              <div>
+                <div class="me-poster-card">
+                  <div class="me-poster-badge"><em>★</em> 8.4</div>
+                  <div class="me-poster-overlay">
+                    <div class="me-poster-title">Spider-Man: Brand New Day</div>
+                    <div class="me-poster-meta">2026</div>
+                    <div class="me-poster-votes">7,635 votes</div>
+                  </div>
+                </div>
+                <div class="me-genre-demo" style="margin-top:12px">
+                  <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9L19.5 10H13z" fill="currentColor" stroke="none"/></svg></div>
+                  <b>Action</b>
+                </div>
+              </div>
+              <div>
+                <div class="me-review-demo" style="margin-top:0">
+                  <div class="me-review-head">
+                    <div class="me-review-avatar">G</div>
+                    <div>
+                      <div class="me-review-author">garethmb</div>
+                      <div class="me-review-date">Apr 24, 2019</div>
+                    </div>
+                    <div class="me-review-rating">9/10</div>
+                  </div>
+                  <div class="me-review-body">The epic saga that started over ten years ago has been building up to the inevitable clash. Every set piece still lands.</div>
+                  <div class="me-review-more">Read more</div>
+                </div>
+                <div class="me-app-row" style="margin-top:12px">
+                  <span class="me-app-info-chip">2019 · 3h 01m</span>
+                  <span class="me-app-info-chip">Released</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="me-panel is-states reveal" style="--delay: 80ms">
+            <div class="me-panel-head"><h3>Feedback &amp; states</h3><span>Loading · empty · error</span></div>
+            <div class="me-states-stack">
+              <div class="me-state-card">
+                <div class="me-state-icon" style="color:#0963db"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19z"/><path d="M12 9v5M12 17h.01"/></svg></div>
+                <div class="me-state-title">Couldn't load reviews</div>
+                <div class="me-state-msg">The request timed out. Check your connection and try again.</div>
+                <span class="me-state-btn">Try again</span>
+              </div>
+              <div class="me-state-card">
+                <div class="me-state-icon" style="color:#b3c739"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l2-8h12l2 8v6H4z"/><path d="M4 13h5l1 2h4l1-2h5"/></svg></div>
+                <div class="me-state-title">No reviews yet</div>
+                <div class="me-state-msg">Nobody has reviewed this movie on TMDB. Check back later.</div>
+              </div>
+              <div class="me-banner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg>
+                Couldn't load more movies.
+                <span class="retry">Retry</span>
+              </div>
+              <div class="me-skeletons" aria-hidden="true">
+                <div class="me-skeleton is-wide"></div>
+                <div class="me-skeleton"></div>
+                <div class="me-skeleton is-short"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="me-section" id="wireframes">
+      <div class="shell">
+        <div class="me-section-head reveal">
+          <p class="section-index">03 / Wireframes</p>
+          <h2 class="me-section-title">Five screens, mapped <span class="serif-accent">before pixels.</span></h2>
+          <p class="me-section-lede">A structural blueprint for the main flow: Genres to Movies to Movie Detail to Reviews, plus Search as the second root tab.</p>
+        </div>
+        <div class="me-wireframes reveal">
+          <div class="me-wireframe">
+            <div class="me-wireframe-cap"><b>Genres</b><span>01</span></div>
+            <div class="me-wf-phone">
+              <div class="me-wf-top"><span class="me-wf-pill"></span><span class="me-wf-pill"></span></div>
+              <div class="me-wf-line is-dark"></div>
+              <div class="me-wf-line is-mid"></div>
+              <div class="me-wf-line is-short"></div>
+              <div class="me-wf-chips"><span class="me-wf-chip"></span><span class="me-wf-chip"></span></div>
+              <div class="me-wf-grid"><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div></div>
+            </div>
+          </div>
+          <div class="me-wireframe">
+            <div class="me-wireframe-cap"><b>Movies</b><span>02</span></div>
+            <div class="me-wf-phone">
+              <div class="me-wf-top"><span class="me-wf-back"></span><span class="me-wf-pill"></span></div>
+              <div class="me-wf-line is-dark"></div>
+              <div class="me-wf-line is-mid"></div>
+              <div class="me-wf-chips"><span class="me-wf-chip is-on"></span><span class="me-wf-chip"></span></div>
+              <div class="me-wf-line is-short" style="align-self:flex-end"></div>
+              <div class="me-wf-grid"><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div></div>
+            </div>
+          </div>
+          <div class="me-wireframe">
+            <div class="me-wireframe-cap"><b>Movie Detail</b><span>03</span></div>
+            <div class="me-wf-phone">
+              <div class="me-wf-block" style="flex:none;height:72px"></div>
+              <div class="me-wf-line is-dark"></div>
+              <div class="me-wf-line is-short"></div>
+              <div class="me-wf-chips"><span class="me-wf-chip"></span><span class="me-wf-chip"></span><span class="me-wf-chip"></span></div>
+              <div class="me-wf-row"><div class="me-wf-block"></div><div class="me-wf-block"></div></div>
+              <div class="me-wf-line is-dark" style="width:42%"></div>
+              <div class="me-wf-block" style="flex:none;height:48px"></div>
+              <div class="me-wf-block" style="flex:none;height:40px"></div>
+            </div>
+          </div>
+          <div class="me-wireframe">
+            <div class="me-wireframe-cap"><b>Reviews</b><span>04</span></div>
+            <div class="me-wf-phone">
+              <div class="me-wf-top"><span class="me-wf-back"></span><span class="me-wf-pill"></span></div>
+              <div class="me-wf-line is-dark"></div>
+              <div class="me-wf-line is-short"></div>
+              <div class="me-wf-rows">
+                <div class="me-wf-block" style="flex:none;height:62px"></div>
+                <div class="me-wf-line is-mid"></div>
+                <div class="me-wf-line"></div>
+                <div class="me-wf-line is-mid"></div>
+                <div class="me-wf-block" style="flex:none;height:56px"></div>
+              </div>
+            </div>
+          </div>
+          <div class="me-wireframe">
+            <div class="me-wireframe-cap"><b>Search</b><span>05</span></div>
+            <div class="me-wf-phone">
+              <div class="me-wf-block" style="flex:none;height:24px;border-radius:8px"></div>
+              <div class="me-wf-grid-3"><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div><div class="me-wf-block"></div></div>
+              <div class="me-wf-dots"></div>
+            </div>
+          </div>
+        </div>
+        <div class="me-app-row reveal" style="margin-top:20px">
+          <span class="me-app-info-chip">Genres → Movies → Movie Detail → Reviews</span>
+          <span class="me-app-info-chip">Search → Movie Detail → Trailer</span>
+          <span class="me-app-info-chip">Root tabs: Genres · Search</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="me-section is-alt" id="icons">
+      <div class="shell">
+        <div class="me-section-head reveal">
+          <p class="section-index">04 / Iconography</p>
+          <h2 class="me-section-title">SF Symbols, drawn <span class="serif-accent">for handoff.</span></h2>
+          <p class="me-section-lede">System icons keep the app feeling native and light. Each symbol is mapped to one role so implementation stays consistent between design and UIKit.</p>
+        </div>
+        <div class="me-icons reveal">
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></div><div class="me-icon-name">chevron.left</div><div class="me-icon-role">Back navigation</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><div class="me-icon-name">magnifyingglass</div><div class="me-icon-role">Search field</div></div>
+          <div class="me-icon-card"><div class="me-icon-box is-lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor" stroke="none"/></svg></div><div class="me-icon-name">star.fill</div><div class="me-icon-role">Rating badge</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div><div class="me-icon-name">xmark</div><div class="me-icon-role">Close / dismiss</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v16M8 4l-3 3M8 4l3 3M16 20V4M16 20l-3-3M16 20l3-3"/></svg></div><div class="me-icon-name">arrow.up.arrow.down</div><div class="me-icon-role">Sort filter</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></div><div class="me-icon-name">square.grid.2x2</div><div class="me-icon-role">Grid view / Genres tab</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg></div><div class="me-icon-name">list.bullet</div><div class="me-icon-role">List view</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div><div class="me-icon-name">line.3.horizontal.decrease</div><div class="me-icon-role">Genre filter</div></div>
+          <div class="me-icon-card"><div class="me-icon-box is-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="none"/><path d="M10 8.5l6 3.5-6 3.5z" fill="#fff" stroke="none"/></svg></div><div class="me-icon-name">play.circle.fill</div><div class="me-icon-role">Trailer play</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19z"/><path d="M12 9v5M12 17h.01"/></svg></div><div class="me-icon-name">exclamationmark.triangle</div><div class="me-icon-role">Error state</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l2-8h12l2 8v6H4z"/><path d="M4 13h5l1 2h4l1-2h5"/></svg></div><div class="me-icon-name">tray</div><div class="me-icon-role">Empty state</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg></div><div class="me-icon-name">arrow.clockwise</div><div class="me-icon-role">Retry</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div><div class="me-icon-name">exclamationmark.circle</div><div class="me-icon-role">Info banner</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10l5-3v10l-5-3"/><path d="M4 4l16 16"/></svg></div><div class="me-icon-name">video.slash</div><div class="me-icon-role">Trailer unavailable</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div><div class="me-icon-name">film</div><div class="me-icon-role">Movie fallback / app</div></div>
+          <div class="me-icon-card"><div class="me-icon-box is-lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9L19.5 10H13z" fill="currentColor" stroke="none"/></svg></div><div class="me-icon-name">bolt.fill</div><div class="me-icon-role">Action genre</div></div>
+          <div class="me-icon-card"><div class="me-icon-box is-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></div><div class="me-icon-name">map.fill</div><div class="me-icon-role">Adventure / History genre</div></div>
+          <div class="me-icon-card"><div class="me-icon-box is-lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div><div class="me-icon-name">sparkles</div><div class="me-icon-role">Animation / Fantasy genre</div></div>
+          <div class="me-icon-card"><div class="me-icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><rect x="9" y="11" width="6" height="5" rx="1" fill="currentColor" stroke="none"/></svg></div><div class="me-icon-name">lock.shield.fill</div><div class="me-icon-role">Crime genre</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="me-section" id="screens">
+      <div class="shell">
+        <div class="me-section-head reveal">
+          <p class="section-index">05 / Shipped screens</p>
+          <h2 class="me-section-title">The design system <span class="serif-accent">in motion.</span></h2>
+          <p class="me-section-lede">Real simulator captures from the UIKit + XIB build. The same tokens, typography, cards, chips, and state patterns carry every screen.</p>
+        </div>
+        <div class="me-screens">
+          <article class="me-screen-card reveal">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/01-genres-grid.png" alt="Movie Explore genres grid screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Genres Grid</b><span>01 / Root</span></div>
+            <p>Grid or list mode, A-Z sorting, 19 kategori badge, and poster-backed genre tiles with accent icons.</p>
+          </article>
+          <article class="me-screen-card reveal" style="--delay: 60ms">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/02-genres-list.png" alt="Movie Explore genres list screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Genres List</b><span>02 / Root</span></div>
+            <p>Compact rows keep the same imagery and scan rhythm when a user prefers a denser list.</p>
+          </article>
+          <article class="me-screen-card reveal" style="--delay: 120ms">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/03-movies-grid.png" alt="Movie Explore movies grid screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Movies Grid</b><span>03 / Discover</span></div>
+            <p>Poster cards with rating badges, year, and votes. Sort chips and page context sit above the grid.</p>
+          </article>
+          <article class="me-screen-card reveal">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/04-movie-detail.png" alt="Movie Explore movie detail screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Movie Detail</b><span>04 / Detail</span></div>
+            <p>Backdrop, tagline, meta, genre chips, star rating, status card, synopsis, trailer, and review preview.</p>
+          </article>
+          <article class="me-screen-card reveal" style="--delay: 60ms">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/05-reviews.png" alt="Movie Explore reviews screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Reviews</b><span>05 / Community</span></div>
+            <p>Review cards with rating pills, Read more / Show less, load more, pull to refresh, and empty states.</p>
+          </article>
+          <article class="me-screen-card reveal" style="--delay: 120ms">
+            <div class="me-screen-device"><img src="../assets/img/projects/movie-swift/06-search.png" alt="Movie Explore search screen" loading="lazy"></div>
+            <div class="me-screen-meta"><b>Search</b><span>06 / Root</span></div>
+            <p>Explore mode with a three-column poster grid, keyword search, clear field, and paged results.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="me-next">
+      <div class="shell">
+        <div class="me-next-grid">
+          <a class="me-next-card reveal" href="movie-swift.html">
+            <span>Technical case</span>
+            <strong>UIKit + XIB build</strong>
+            <p>VIPER modules, UIKit views, XIB layouts, API layer, and the SwiftUI to UIKit migration story.</p>
+            <em>Read the build →</em>
+          </a>
+          <a class="me-next-card reveal" style="--delay: 70ms" href="../design.html">
+            <span>Design portfolio</span>
+            <strong>More visual work</strong>
+            <p>Healthcare back-office flows, banking iOS journeys, landing pages, and design systems.</p>
+            <em>View all design work →</em>
+          </a>
+          <a class="me-next-card reveal" style="--delay: 140ms" href="https://www.figma.com/design/eLLCCGC0fduZF5CJWyo6DK/Movie-Explore-Design?node-id=0-1" target="_blank" rel="noopener">
+            <span>Source file</span>
+            <strong>Figma design</strong>
+            <p>Original frames for genres, discover, detail, reviews, search, and the design system board.</p>
+            <em>Open Figma ↗</em>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="../assets/img/logo-mark.svg" width="30" height="30" alt="">
+        <span>Hamzhya Salsatinnov Hairy</span>
+      </div>
+      <p class="footer-note">AI Product Manager · Enterprise SaaS · AI Systems</p>
+      <div class="footer-links">
+        <a href="../design.html">Design portfolio ↑</a>
+        <a href="../index.html#work">All projects ↗</a>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

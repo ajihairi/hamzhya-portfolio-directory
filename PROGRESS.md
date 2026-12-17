@@ -135,3 +135,12 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added YELO Mobile as Work Project Showcase card after OCTO Mobile - CIMB Niaga (before Trakr ERP) with See Details button.
 - Created projects/yelo-mobile.html with visual design case study, brief, design choices, user flow, and all five cropped sections.
 - Added YELO Mobile to design.html visual design portfolio grid as a wide feature card.
+
+## 2026-12-17 16:40 WIB
+
+- Added Movie Explore mobile design showcase page `projects/movie-explore-design.html` from `~/works/film-viper/docs/design/figma-import/movie-explore-design.html` sections: art direction, design system (palette, typography, spacing, controls, cards, feedback states), wireframes, SF Symbols iconography, and six real simulator screens.
+- Added `assets/css/movie-explore.css` and `assets/img/design/movie-explore.png`; added Movie Explore as a wide card in `design.html` linking to the design showcase page.
+- Refreshed visual cover boards in `assets/img/design/` for Kesia HIS, Trakr ERP, BRI Design System, and OCTO Mobile using schematic UI recreations; CIMB board explicitly labeled "Schematic recreation, no client data".
+- Linked Movie Explore design showcase from `projects/movie-swift.html` aside and updated README detail page count to twelve.
+- QA on `projects/movie-explore-design.html` and `design.html`: no console errors, no horizontal overflow at 1440px and 390px, light/dark themes work, real screenshots lazy-load correctly, all local links resolve.
+- Pending next: enhance remaining work detail pages to be more visual-first (BRI and CIMB enhancement skipped for now, keep as is).
