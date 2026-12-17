@@ -144,3 +144,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Linked Movie Explore design showcase from `projects/movie-swift.html` aside and updated README detail page count to twelve.
 - QA on `projects/movie-explore-design.html` and `design.html`: no console errors, no horizontal overflow at 1440px and 390px, light/dark themes work, real screenshots lazy-load correctly, all local links resolve.
 - Pending next: enhance remaining work detail pages to be more visual-first (BRI and CIMB enhancement skipped for now, keep as is).
+
+## 2026-12-17 16:50 WIB
+
+- Moved the Mobile & Personal project group above AI Experiments in index.html, keeping Work Project Showcase first. Verified desktop and mobile with no console errors or overflow.
