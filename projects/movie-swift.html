@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>movie-swift | Hamzhya Salsatinnov Hairy</title>
-  <meta name="description" content="movie-swift: a VIPER-scaffolded movie browser written in SwiftUI for native iOS.">
+  <title>Movie Explore - movie-swift | Hamzhya Salsatinnov Hairy</title>
+  <meta name="description" content="Movie Explore (movie-swift): a native iOS movie discovery app built with UIKit + XIB and VIPER.">
   <meta name="author" content="Hamzhya Salsatinnov Hairy">
   <meta name="theme-color" content="#0b1020">
   <script>
@@ -16,8 +16,8 @@
     })();
   </script>
   <meta property="og:type" content="article">
-  <meta property="og:title" content="movie-swift | Hamzhya Salsatinnov Hairy">
-  <meta property="og:description" content="movie-swift: a VIPER-scaffolded movie browser written in SwiftUI for native iOS.">
+  <meta property="og:title" content="Movie Explore - movie-swift | Hamzhya Salsatinnov Hairy">
+  <meta property="og:description" content="Movie Explore (movie-swift): a native iOS movie discovery app built with UIKit + XIB and VIPER.">
   <meta property="og:image" content="https://ajihairi.github.io/hamzhya-portfolio-directory/assets/img/og-card.png">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/styles.css">
@@ -58,39 +58,30 @@
     </nav>
   </header>
   <main id="main">
-
     <section class="case-hero">
       <div class="shell">
         <a class="case-back" href="../index.html#work">← Back to selected work</a>
         <div class="case-hero-grid">
           <div class="case-hero-copy reveal">
             <p class="case-kicker">Mobile / Native iOS</p>
-            <h1 class="case-title">movie-swift</h1>
-            <p class="case-tagline">A VIPER-scaffolded movie browser in SwiftUI.</p>
-            <p class="case-summary">A native iOS movie browsing app organized as a VIPER scaffold: Genres, Movies, Search, Movie Detail, and Reviews modules with dedicated View, Presenter, Interactor, Router, and Entity layers, plus a small design system for states and reusable components.</p>
+            <h1 class="case-title">Movie Explore</h1>
+            <p class="case-tagline">A native iOS movie discovery app built with UIKit + XIB and VIPER.</p>
+            <p class="case-summary">Movie Explore (repo: movie-swift) helps users browse TMDB movies across genres, discover titles, open movie detail, read reviews, search, and watch trailers. Built with a shared design system, testable API layer, and a full migration from SwiftUI to UIKit + XIB after a project constraint.</p>
             <div class="case-hero-links">
               <a class="btn btn-primary" href="https://github.com/ajihairi/movie-swift" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://www.figma.com/design/eLLCCGC0fduZF5CJWyo6DK/Movie-Explore-Design?node-id=0-1" target="_blank" rel="noopener">Figma design <span aria-hidden="true">↗</span></a>
             </div>
             <div class="case-meta-grid">
-              <div class="case-meta-item"><span>Role</span><strong>iOS Developer</strong></div>
-<div class="case-meta-item"><span>Stack</span><strong>Swift, SwiftUI, VIPER</strong></div>
-<div class="case-meta-item"><span>Status</span><strong>Public repo</strong></div>
-<div class="case-meta-item"><span>Category</span><strong>Mobile engineering</strong></div>
+              <div class="case-meta-item"><span>Role</span><strong>iOS Developer &amp; Product Designer</strong></div>
+              <div class="case-meta-item"><span>Stack</span><strong>Swift, UIKit + XIB, VIPER, TMDB API v3</strong></div>
+              <div class="case-meta-item"><span>Status</span><strong>Public repo</strong></div>
+              <div class="case-meta-item"><span>Category</span><strong>Mobile engineering</strong></div>
             </div>
           </div>
-          <div class="case-hero-visual has-phone reveal" style="--delay: 120ms"><span class="visual-ribbon">SwiftUI · iOS</span>
-      <div class="ms-phone" aria-hidden="true">
-        <div class="ms-notch"></div>
-        <div class="ms-screen">
-          <div class="ms-head"><span class="ms-title">Popular movies</span><span class="ms-pill">VIPER</span></div>
-          <div class="ms-poster"></div>
-          <div class="ms-row"><span></span><span></span><span></span></div>
-          <div class="ms-line"></div>
-          <div class="ms-line short"></div>
-          <div class="ms-states"><span>Loading</span><span>Loaded</span><span>Empty</span><span>Error</span></div>
-        </div>
-      </div>
-    </div>
+          <div class="case-hero-visual is-tall is-plain reveal" style="--delay: 120ms">
+            <span class="visual-ribbon">UIKit + XIB</span>
+            <img src="../assets/img/projects/movie-swift/01-genres-grid.png" alt="Movie Explore genres screen">
+          </div>
         </div>
       </div>
     </section>
@@ -98,59 +89,67 @@
     <section class="case-section">
       <div class="shell case-layout">
         <div class="case-content reveal">
-          
-      <h2>Architecture and screens</h2>
-      <p><strong>movie-swift</strong> explores a clean native iOS architecture for a movie browsing product. Each feature module owns its View, Presenter, Interactor, Router, and Entity layers, while shared design-system components handle typography, color, state views, and common UI elements.</p>
-      <div class="case-cards">
-        <div class="case-fact"><strong>5</strong><span>feature modules: Genres, Movies, Search, Detail, Reviews</span></div>
-        <div class="case-fact"><strong>9</strong><span>shared design-system components</span></div>
-        <div class="case-fact"><strong>4</strong><span>interface-state patterns for loading, empty, error, retry</span></div>
-      </div>
-      <h3>What is inside</h3>
-      <ul>
-        <li>VIPER feature modules with separate View, Presenter, Interactor, Router, and Entity layers.</li>
-        <li>A design-system theme with a flat palette: lime primary, bright blue secondary, navy text, and neutral surfaces.</li>
-        <li>Reusable interface states including error and empty state cards, info banners, inline retry footers, and a loading treatment.</li>
-        <li>Shared components for poster cards, cached async images, screen headers, badges, search fields, buttons, review cards, tab bar, and bottom sheet.</li>
-        <li>Movie detail screen with trailer sheet and YouTube fallback, reviews section, and paginated list handling.</li>
-      </ul>
-      <h3>Interface states</h3>
-      <div class="case-flow"><span>Loading</span><i>→</i><span>Loaded</span><i>→</i><span>Empty</span><i>→</i><span>Error</span><i>→</i><span>Retry</span></div>
-      <h3>Palette in code</h3>
-      <pre class="case-code">enum app {
-  static let primary = Color(hex: "B3C739")     // Lime Green
-  static let secondary = Color(hex: "0963DB")   // Bright Blue
-  static let textPrimary = Color(hex: "001E42") // Dark Navy
-  static let surface = Color(hex: "FFFFFF")     // Surface
-}</pre>
-    
+          <h2>Project overview</h2>
+          <p><strong>Movie Explore</strong> is a native iOS app for discovering movies through The Movie Database (TMDB). It started from an explored Figma design and ended as a UIKit + XIB production-style app with clear VIPER modules, reusable design-system components, API error mapping, pagination, and interface states.</p>
+          <div class="case-cards">
+            <div class="case-fact"><strong>5</strong><span>feature modules: Genres, Movies, Movie Detail, Reviews, Search</span></div>
+            <div class="case-fact"><strong>12</strong><span>UIKit XIB files with Auto Layout</span></div>
+            <div class="case-fact"><strong>9</strong><span>API unit tests with Swift Testing and stub network</span></div>
+          </div>
+          <h3>What I built</h3>
+          <ul>
+            <li><strong>Design flow and Figma exploration:</strong> mapped genres, discover, detail, reviews, search, trailer, bottom sheets, and design tokens before implementation.</li>
+            <li><strong>UIKit + XIB screens and cells:</strong> Genres, Movies, Movie Detail, Reviews, Search, bottom sheet, and reusable cell XIBs; translucent detail header covering the status bar and dynamic island.</li>
+            <li><strong>VIPER architecture:</strong> dedicated View, Presenter, Interactor, Entity, and Router layers per feature, with pagination, deduplication, generation tokens, and closure-based state updates.</li>
+            <li><strong>Design system first:</strong> color, typography, spacing, border, and radius tokens, plus buttons, chips, badges, search fields, headers, tab bar, bottom sheets, feedback states, poster cards, and review cards.</li>
+            <li><strong>API layer:</strong> URLSession with async/await, URLComponents, JSONDecoder, typed APIError mapping, and a MovieService wrapper over TMDB endpoints.</li>
+            <li><strong>SwiftUI to UIKit migration:</strong> backed up the working SwiftUI version, then migrated M01-M10 to UIKit + XIB, ending with 0 SwiftUI imports and 12 XIB files.</li>
+            <li><strong>Testing and documentation:</strong> Swift Testing API tests with StubURLProtocol, project README, screenshots, design reference, and progress documentation.</li>
+          </ul>
+          <h3>Features</h3>
+          <ul>
+            <li><strong>Genres:</strong> grid or list mode, A-Z / Z-A sorting, pull to refresh, and loading, empty, and error states.</li>
+            <li><strong>Movies:</strong> browse by genre, sort, paged loading, infinite scroll, and retry on failed load more.</li>
+            <li><strong>Movie Detail:</strong> backdrop, title, tagline, year, runtime, genre chips, rating, votes, status, synopsis, trailer card, and three review previews.</li>
+            <li><strong>Reviews:</strong> review list with Read more / Show less, load more, pull to refresh, and loading, empty, and error states.</li>
+            <li><strong>Search:</strong> Explore mode, keyword search, clear field back to Explore, three-column poster grid, and paged results.</li>
+            <li><strong>Trailer and bottom sheet:</strong> fullscreen WKWebView YouTube player and option sheets for view mode, sorting, and genres.</li>
+          </ul>
+          <h3>Interface states</h3>
+          <div class="case-flow"><span>Loading</span><i>→</i><span>Loaded</span><i>→</i><span>Empty</span><i>→</i><span>Error</span><i>→</i><span>Retry</span></div>
+          <p>Beyond the happy path: refresh failures keep existing data and show a banner, load-more failures show a footer retry, long reviews expand and collapse, and missing trailers have a designed message state.</p>
+          <h3>Screens</h3>
+          <div class="case-gallery movie-gallery">
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/01-genres-grid.png" alt="Movie Explore genres grid screen" loading="lazy"><figcaption>Genres Grid</figcaption></figure>
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/02-genres-list.png" alt="Movie Explore genres list screen" loading="lazy"><figcaption>Genres List</figcaption></figure>
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/03-movies-grid.png" alt="Movie Explore movies grid screen" loading="lazy"><figcaption>Movies</figcaption></figure>
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/04-movie-detail.png" alt="Movie Explore movie detail screen" loading="lazy"><figcaption>Movie Detail</figcaption></figure>
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/05-reviews.png" alt="Movie Explore reviews screen" loading="lazy"><figcaption>Reviews</figcaption></figure>
+            <figure class="case-shot"><img src="../assets/img/projects/movie-swift/06-search.png" alt="Movie Explore search screen" loading="lazy"><figcaption>Search</figcaption></figure>
+          </div>
+          <h3>Architecture notes</h3>
+          <p>The project follows VIPER per feature with UIKit ViewControllers and XIB layouts. API requests go from View to Presenter to Interactor to MovieService to APIClient to URLSession and TMDB, then decode through JSONDecoder and map errors through APIError. Navigation is owned by Router layers, while the Presenter exposes state changes through a simple onChange closure.</p>
+          <p>Development branches: <strong>main</strong> is the stable branch, <strong>SwiftUI-to-uikit-migration</strong> holds the active UIKit work, and <strong>archived-swiftui-version</strong> preserves the pre-migration SwiftUI implementation.</p>
         </div>
         <aside class="case-aside">
           <div class="case-card reveal">
             <h3>Links</h3>
             <div class="case-link-list">
-              <a href="https://github.com/ajihairi/movie-swift" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a>
+              <a href="https://github.com/ajihairi/movie-swift" target="_blank" rel="noopener"><span>GitHub repo</span><span>↗</span></a>
+              <a href="https://www.figma.com/design/eLLCCGC0fduZF5CJWyo6DK/Movie-Explore-Design?node-id=0-1" target="_blank" rel="noopener"><span>Figma design</span><span>↗</span></a>
+              <a href="../index.html#work"><span>All projects</span><span>→</span></a>
             </div>
           </div>
           <div class="case-card reveal" style="--delay: 80ms">
             <h3>Project note</h3>
-            <p>Native iOS proof of concept. Source and module structure on GitHub.</p>
+            <p>Full documentation lives with the project: README, design references, API and architecture notes, migration plan, progress log, and final simulator screenshots.</p>
           </div>
           <div class="case-card reveal" style="--delay: 140ms">
             <h3>Tags</h3>
-            <div class="case-tags"><span>Swift</span><span>SwiftUI</span><span>VIPER</span><span>Design System</span><span>iOS</span></div>
+            <div class="case-tags"><span>Swift</span><span>UIKit</span><span>XIB</span><span>VIPER</span><span>TMDB API</span><span>iOS</span></div>
           </div>
         </aside>
       </div>
-    </section>
-
-    <section aria-label="Project navigation">
-    <div class="shell">
-      <div class="case-project-nav">
-        <a href="semantic-naming.html"><span>← Previous project</span><strong>Semantic Naming</strong></a>
-        <a href="personal-site.html"><span>Next project →</span><strong>hamzhya.hairy.web.id</strong></a>
-      </div>
-    </div>
     </section>
   </main>
   <footer class="site-footer">

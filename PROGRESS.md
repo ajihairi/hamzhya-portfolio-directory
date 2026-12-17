@@ -122,3 +122,9 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 ## 2026-12-17 15:20 WIB
 
 - Corrected Skandasoft Solution start date to Mar 2026 - Present (Hybrid remote, Indonesia), verified against contract agreement dated 13 March 2026 with term starting 16 March 2026. Updated CIMB/OCTO detail page timeline.
+
+## 2026-12-17 15:30 WIB
+
+- Updated Movie Explore (movie-swift) project card and detail page from current project docs and screenshots at ~/works/hamzhya-movies/movie-project and ~/works/film-viper/docs.
+- Card now reflects UIKit + XIB + VIPER stack; detail page includes real 6 simulator screenshots, Figma design link, features, VIPER architecture, design system, API layer, migration story (SwiftUI -> UIKit + XIB), testing, and interface states.
+- Copied resized screenshots into assets/img/projects/movie-swift/.
