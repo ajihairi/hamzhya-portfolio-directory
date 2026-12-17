@@ -114,3 +114,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Purpose: give design work a clearer, more artistic front door for design opportunities, separate from the engineering-flavored project directory.
 
 - Committed `bbb1bc5 feat: add design portfolio page` and pushed `main`; live `/design.html`, CIMB detail page, design CSS and cover images return HTTP 200. Design nav link active; no console errors; no horizontal overflow on desktop or mobile; light/dark toggle works.
+
+## 2026-12-17 15:10 WIB
+
+- Revised Skandasoft Solution experience entry: Mar 2026 - Present, Hybrid remote (Indonesia). Updated CIMB/OCTO detail page timeline to match.
