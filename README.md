@@ -50,7 +50,7 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 
 ## Content sources
 
-- Career summary, experience, education, recognition: latest CV PDF (`assets/cv/Hamzhya-Hairy-Technical-Product-Manager-CV.pdf`, December 2026).
+- Career summary, experience, education, recognition: latest CV PDF (`assets/cv/Hamzhya-Hairy-Product-Manager-CV-Dec-2026.pdf`, December 2026).
 - Project descriptions: README files / GitHub repositories for `internify-ai`, `figma-xml-to-ui`, `uteuk`, `semanticnaming-propose`, `movie-swift`.
 - Personal site: `https://hamzhya.hairy.web.id` (kept in directory even when temporarily unreachable).
 - Brand logo: Figma `CV-Hamzhya` file, node `1571-354`; colors: blue `#1a75ce`, navy `#13132b`, cyan `#42c6f2`, lime `#c8f03e`.

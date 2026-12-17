@@ -93,3 +93,8 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 ## 2026-12-17
 
 - Hid the Wolin Ventures experience entry from the public portfolio timeline using the HTML `hidden` attribute; content remains in the repo for later restore, not deleted.
+
+## 2026-12-17
+
+- Updated CV download to the newest December 2026 Product Manager CV: `assets/cv/Hamzhya-Hairy-Product-Manager-CV-Dec-2026.pdf`, removed old PDF file, and updated Drive link to `1nvB16W_slQuc8xgu2z9vkSovg-B8kIub`.
+- New CV excludes Wolin Ventures; portfolio timeline entry remains hidden (not deleted) per earlier instruction.
