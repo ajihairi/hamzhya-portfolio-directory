@@ -118,3 +118,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 ## 2026-12-17 15:10 WIB
 
 - Revised Skandasoft Solution experience entry: Jul 2026 - Present, Hybrid remote (Indonesia). Updated CIMB/OCTO detail page timeline to match.
+
+## 2026-12-17 15:20 WIB
+
+- Corrected Skandasoft Solution start date to Mar 2026 - Present (Hybrid remote, Indonesia), verified against contract agreement dated 13 March 2026 with term starting 16 March 2026. Updated CIMB/OCTO detail page timeline.
