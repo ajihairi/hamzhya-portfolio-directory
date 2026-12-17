@@ -89,3 +89,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Removed GAUNG from the public portfolio repo (card, detail page, screenshots) and deleted its Upwork portfolio entry at user request to avoid exposing business details.
 - Updated AI Experiments grid to one full-width card (Semantic Naming) and fixed prev/next links on uteuk and semantic-naming detail pages.
 - Cleaned README and log references to the removed project.
+
+## 2026-12-17
+
+- Hid the Wolin Ventures experience entry from the public portfolio timeline using the HTML `hidden` attribute; content remains in the repo for later restore, not deleted.

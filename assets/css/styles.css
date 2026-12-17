@@ -3880,3 +3880,7 @@ html {
 .project-grid-single .project-visual {
   height: 220px;
 }
+
+[hidden] {
+  display: none !important;
+}
