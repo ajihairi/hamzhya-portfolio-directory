@@ -3884,3 +3884,68 @@ html {
 [hidden] {
   display: none !important;
 }
+
+/* CIMB / OCTO Mobile visual */
+
+.visual-cimb {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(66, 198, 242, 0.2), transparent 45%),
+    var(--paper-2);
+  padding: 34px 16px 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.visual-cimb .visual-label { color: var(--accent-deep); }
+
+.cimb-phone {
+  width: 172px;
+  margin-top: 8px;
+  padding: 10px 8px 8px;
+  border: 2px solid var(--border-strong);
+  border-radius: 20px;
+  background: var(--deep);
+  box-shadow: 5px 5px 0 var(--accent);
+}
+
+.cimb-screen {
+  display: grid;
+  gap: 5px;
+  padding: 9px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.cimb-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--mono);
+  font-size: 6.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cimb-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 6px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  font-size: 8px;
+}
+
+.cimb-row b { color: var(--text); font-weight: 600; }
+.cimb-row span { color: var(--muted); }
+
+.cimb-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.cimb-tags span { padding: 2px 5px; border: 1px solid var(--line-strong); font-family: var(--mono); font-size: 6px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); }
+
+.case-hero-visual .cimb-phone {
+  width: 220px;
+  margin-top: 0;
+}

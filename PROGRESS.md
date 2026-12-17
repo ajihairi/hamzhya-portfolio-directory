@@ -98,3 +98,10 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 
 - Updated CV download to the newest December 2026 Product Manager CV: `assets/cv/Hamzhya-Hairy-Product-Manager-CV-Dec-2026.pdf`, removed old PDF file, and updated Drive link to `1nvB16W_slQuc8xgu2z9vkSovg-B8kIub`.
 - New CV excludes Wolin Ventures; portfolio timeline entry remains hidden (not deleted) per earlier instruction.
+
+## 2026-12-17 14:45 WIB
+
+- Added OCTO Mobile - CIMB Niaga as the first Work Project Showcase card (next to Trakr ERP), role iOS Developer at Skandasoft Solution, client Infosys Solusi Terpadu.
+- Added short experience summary entry under Product Manager & Design Engineer (PT Inari): iOS Developer, Skandasoft Solution, OCTO Mobile - CIMB Niaga, Jul 2026 - Present.
+- Created `projects/cimb-octo-mobile.html` summarizing iOS work from ~/works/cimb specs: ApplyCCETB, ApplyCNAF, CLI, SwiftUI/UIKit, localization, API integration, and screen/state flows.
+- Switched Work Project Showcase grid to 2-column for 4 cards.

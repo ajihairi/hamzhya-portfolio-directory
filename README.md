@@ -9,7 +9,8 @@ Built as a static site for GitHub Pages: HTML, CSS, and vanilla JS with no build
 ```text
 .
 ├── index.html                 # Single-page portfolio
-├── projects/                  # Ten dedicated project detail pages
+├── projects/                  # Eleven dedicated project detail pages
+│   ├── cimb-octo-mobile.html  # Enterprise iOS work: OCTO Mobile - CIMB Niaga
 │   ├── trakr-erp.html         # Work Project Showcase: interactive flow, screens, states
 │   ├── kesia-his.html         # Work Project Showcase: interactive flow, screens, states
 │   ├── bri-design-system.html # Work Project Showcase: interactive flow, screens, states
@@ -63,8 +64,8 @@ The repo is intended for GitHub Pages from the repository root (`main` branch).
 - `movie-swift` is the only mobile project listed here.
 - Portfolio Directory meta card removed from the public site per feedback.
 - No em dashes in public content.
-- Work section includes a **Work Project Showcase** group above AI Experiments with three product items: Trakr ERP, Kesia HIS, and BRI Design System. Each card has a primary-colored **See Details** button.
-- Those three detail pages contain the interactive complete flow, UI screen schematic, and different interface states; there is no standalone Flows section on the homepage.
+- Work section includes a **Work Project Showcase** group above AI Experiments with four product items: OCTO Mobile - CIMB Niaga, Trakr ERP, Kesia HIS, and BRI Design System. Each card has a primary-colored **See Details** button.
+- Interactive complete flow, UI screen schematic, and interface states live inside the relevant project detail pages; there is no standalone Flows section on the homepage.
 - Every project card links to its own HTML detail page under `projects/`; external repo/docs/live links remain as secondary links.
 - `Let's talk` CTAs open WhatsApp (`wa.me/6285157623307`) with a preset English message.
 - Dark mode is default (`data-theme="dark"` on `<html>`); light mode uses `#F4F4F6` base with cool gray derived shades (`#ECEEF2`, `#E2E5EC`) and white cards. Navbar has sun/moon icon toggle; preference persists in localStorage.
