@@ -167,3 +167,10 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added fifth BRI section `#ux-homepage` ("Homepage BRImo Timor Leste") below the UX rules: flow board copied to `assets/img/projects/bri-ux/05-brimo-timor-leste-homepage-flow.png`, with notes for logout confirmation, activity history, accounts overview, homepage states, and a link to open the high-res board. Wide board uses a horizontal scroll container with `min-width: 1500px` so text stays readable on desktop and mobile.
 - QA on BRI page desktop and mobile: no console errors, no horizontal page overflow, all 5 boards load, anchors resolve.
 - Updated design.html BRI card thumbnail to use `assets/img/projects/bri-ux/04-confirmation-behavior.png` and moved BRI card directly below YELO (paired with OCTO, followed by Movie Explore wide card).
+
+
+## 2026-12-18
+
+- Added a Design teaser section (`#design`, `03 / Design`) to homepage between Career and Selected Work: top 3 design cards in a horizontal row (Kesia HIS, YELO Mobile, BRI Design System) plus a View all button linking to `design.html`.
+- Homepage nav and mobile nav `03 / Design` now point to `#design` on the homepage (other pages still link to `design.html`).
+- On small screens the 3 design cards become a horizontal snap-scroll row. Verified desktop and mobile: no errors, no overflow, all images load.
