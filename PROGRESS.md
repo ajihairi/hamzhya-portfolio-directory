@@ -166,3 +166,4 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added BRI UX section CSS in `assets/css/project.css`, anchor nav, and updated BRI card copy in `design.html`.
 - Added fifth BRI section `#ux-homepage` ("Homepage BRImo Timor Leste") below the UX rules: flow board copied to `assets/img/projects/bri-ux/05-brimo-timor-leste-homepage-flow.png`, with notes for logout confirmation, activity history, accounts overview, homepage states, and a link to open the high-res board. Wide board uses a horizontal scroll container with `min-width: 1500px` so text stays readable on desktop and mobile.
 - QA on BRI page desktop and mobile: no console errors, no horizontal page overflow, all 5 boards load, anchors resolve.
+- Updated design.html BRI card thumbnail to use `assets/img/projects/bri-ux/04-confirmation-behavior.png` and moved BRI card directly below YELO (paired with OCTO, followed by Movie Explore wide card).
