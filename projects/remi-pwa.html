@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remi Score Keeper - Card Game PWA | Hamzhya Salsatinnov Hairy</title>
+  <meta name="description" content="Remi Score Keeper: mobile-first installable PWA for pass-and-play and online Remi card game scoring with Supabase, community leaderboards, and Aturan Peuncit.">
+  <meta name="author" content="Hamzhya Salsatinnov Hairy">
+  <meta name="theme-color" content="#0b1020">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hsh-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Remi Score Keeper - Card Game PWA | Hamzhya Salsatinnov Hairy">
+  <meta property="og:description" content="Remi Score Keeper: mobile-first installable PWA for pass-and-play and online Remi card game scoring.">
+  <meta property="og:image" content="https://ajihairi.github.io/hamzhya-portfolio-directory/assets/img/projects/remi-pwa/cover.png">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Hamzhya Salsatinnov Hairy - home">
+        <img class="brand-logo" src="../assets/img/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text"><span class="brand-blue">HAMZHYA</span> <span class="brand-navy">HAIRY</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">01 / About</a>
+        <a href="../index.html#experience">02 / Career</a>
+        <a href="../design.html">03 / Design</a>
+        <a href="../index.html#work">04 / Work</a>
+        <a href="../index.html#cv">05 / CV</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta" href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="../index.html#about">01 / About</a>
+      <a href="../index.html#experience">02 / Career</a>
+      <a href="../design.html">03 / Design</a>
+      <a href="../index.html#work">04 / Work</a>
+      <a href="../index.html#cv">05 / CV</a>
+      <a href="https://wa.me/6285157623307?text=Hi%20Hamzhya%2C%20I%27m%20interested%20in%20your%20profile." target="_blank" rel="noopener">Let’s talk ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="shell">
+        <a class="case-back" href="../index.html#work">← Back to selected work</a>
+        <div class="case-hero-grid">
+          <div class="case-hero-copy reveal">
+            <p class="case-kicker">Product Design &amp; Engineering · Installable PWA</p>
+            <h1 class="case-title">Remi Score Keeper</h1>
+            <p class="case-tagline">Score the table, skip the math.</p>
+            <p class="case-summary">A mobile-first installable PWA for keeping score in Remi card games. Supports pass-and-play tables and online rooms joined by a 6-character code, with optional community rosters, per-community leaderboards, the Aturan Peuncit reset rule, same-player rematch, and game history.</p>
+            <div class="case-hero-links">
+              <a class="btn btn-primary" href="https://github.com/ajihairi/remi-pwa" target="_blank" rel="noopener">GitHub repo <span class="btn-icon" aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="#screens">Screens <span class="btn-icon" aria-hidden="true">↓</span></a>
+            </div>
+            <div class="case-meta-grid">
+              <div class="case-meta-item"><span>Role</span><strong>Product Designer &amp; Engineer</strong></div>
+              <div class="case-meta-item"><span>Stack</span><strong>Next.js 14 · React · TypeScript · Supabase</strong></div>
+              <div class="case-meta-item"><span>Platform</span><strong>Installable PWA · Mobile-first</strong></div>
+              <div class="case-meta-item"><span>Year</span><strong>2026</strong></div>
+            </div>
+          </div>
+          <div class="case-hero-visual is-plain reveal" style="--delay: 120ms">
+            <span class="visual-ribbon">Installable PWA</span>
+            <img src="../assets/img/projects/remi-pwa/cover.png" alt="Remi Score Keeper PWA home, scoreboard with Aturan Peuncit reset, and finished screen with same-player rematch">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="shell case-layout">
+        <div class="case-content reveal">
+          <h2>Product overview</h2>
+          <p><strong>Remi Score Keeper</strong> is a mobile-first, installable PWA for keeping score in Remi card games. It covers local pass-and-play tables and online rooms joined by a 6-character code, with optional community rosters and per-community leaderboards.</p>
+          <div class="case-cards">
+            <div class="case-fact"><strong>2-4</strong><span>players per table, with host playing or scorekeeping only</span></div>
+            <div class="case-fact"><strong>6-char</strong><span>join code for online rooms, guests can join with anonymous auth</span></div>
+            <div class="case-fact"><strong>PWA</strong><span>installable app shell with service worker and offline fallback</span></div>
+          </div>
+
+          <h3>What I built</h3>
+          <ul>
+            <li><strong>Game setup and local pass-and-play:</strong> 2-4 players, host plays or keeps score only, free numeric scores or multiples of 5, and target scores of 500, 1000, or custom multiples of 500.</li>
+            <li><strong>Online lobby and join-by-code:</strong> host creates a room with a join code, non-host seats stay open for joiners without an account, guests use anonymous auth, and the host starts once 2 to max_players seats are filled.</li>
+            <li><strong>Scoreboard and round entry:</strong> per-round score entry, undo last round, finish detection at target, shared-win or extra-round tie dialog, and a read-only realtime view for online participants.</li>
+            <li><strong>Aturan Peuncit:</strong> optional rule where a player with effective total of at least 100 who is strictly overtaken by another player (ties excluded) is reset to 0. Resets are stored as <code>round_resets</code>, applied atomically in <code>submit_round</code>, cascade on undo, and count toward final totals and the leaderboard.</li>
+            <li><strong>Same-player rematch:</strong> finished screen offers "Game selanjutnya - pemain sama" to create the next game with the same players, roster mappings, community, and settings. Scores reset and online games get a fresh lobby and join code.</li>
+            <li><strong>Communities and leaderboard:</strong> roster entries for players without accounts, optional roster linking and claiming, and per-community leaderboards ranked by wins, total points, then games played while preserving negative points.</li>
+            <li><strong>History:</strong> finished and active game summaries for the signed-in host, with dates formatted in Asia/Jakarta (WIB).</li>
+            <li><strong>PWA shell:</strong> web manifest, app icons, app-shell service worker, and an <code>/offline</code> fallback page. Gameplay writes are online-first to Supabase.</li>
+            <li><strong>Ads ready:</strong> an <code>&lt;AdSlot /&gt;</code> component is reserved for future AdSense use and renders nothing unless both client and slot IDs are configured.</li>
+            <li><strong>Testing:</strong> Vitest and Testing Library coverage for scoring rules, validation, rounds, join flow, community services, and UI components.</li>
+          </ul>
+
+          <h3>Product flows</h3>
+          <p><strong>Local table</strong></p>
+          <div class="case-flow"><span>Home</span><i>→</i><span>Setup</span><i>→</i><span>Scoreboard</span><i>→</i><span>Finish</span><i>→</i><span>Rematch</span><i>→</i><span>History</span></div>
+          <p><strong>Online room</strong></p>
+          <div class="case-flow"><span>Home</span><i>→</i><span>Create room</span><i>→</i><span>Join code</span><i>→</i><span>Lobby</span><i>→</i><span>Scoreboard</span><i>→</i><span>Finish</span><i>→</i><span>Rematch</span></div>
+
+          <h3>Interface states</h3>
+          <div class="case-flow"><span>Empty roster</span><i>→</i><span>Lobby waiting</span><i>→</i><span>Guest join</span><i>→</i><span>Peuncit reset</span><i>→</i><span>Tie dialog</span><i>→</i><span>Finished + rematch</span><i>→</i><span>Offline fallback</span></div>
+          <p>Beyond the happy path: the scoreboard shows Peuncit resets inline on the affected round, the finish screen only enables Finish once a player reaches the target, undo cascades resets back out, and offline navigation falls back to a dedicated offline screen while writes stay online-first.</p>
+
+          <h3>Tech notes</h3>
+          <p>Built with Next.js 14 App Router, React 18, TypeScript, and Tailwind CSS. Supabase Auth and Postgres handle accounts and game data through RLS policies and atomic SECURITY DEFINER RPCs for round submission, finish, and rematch. The database migrations cover the initial schema, community creation, max players, Peuncit resets, and rematch support.</p>
+
+          <h3 id="screens">Screens</h3>
+          <div class="remi-gallery">
+            <figure class="remi-shot">
+              <a href="../assets/img/projects/remi-pwa/01-home.png" target="_blank" rel="noopener" title="Open full screenshot">
+                <img src="../assets/img/projects/remi-pwa/01-home.png" alt="Remi Score Keeper home screen with Meja Remi hero and navigation" loading="lazy">
+              </a>
+              <figcaption>Home · Meja Remi</figcaption>
+            </figure>
+            <figure class="remi-shot">
+              <a href="../assets/img/projects/remi-pwa/02-setup-peuncit.png" target="_blank" rel="noopener" title="Open full screenshot">
+                <img src="../assets/img/projects/remi-pwa/02-setup-peuncit.png" alt="Game setup screen with Aturan Peuncit toggle and player setup" loading="lazy">
+              </a>
+              <figcaption>Setup · Aturan Peuncit toggle</figcaption>
+            </figure>
+            <figure class="remi-shot">
+              <a href="../assets/img/projects/remi-pwa/03-scoreboard-peuncit.png" target="_blank" rel="noopener" title="Open full screenshot">
+                <img src="../assets/img/projects/remi-pwa/03-scoreboard-peuncit.png" alt="Scoreboard with total bar, round history, and Peuncit reset badges" loading="lazy">
+              </a>
+              <figcaption>Scoreboard · Peuncit reset</figcaption>
+            </figure>
+            <figure class="remi-shot">
+              <a href="../assets/img/projects/remi-pwa/04-finished-rematch.png" target="_blank" rel="noopener" title="Open full screenshot">
+                <img src="../assets/img/projects/remi-pwa/04-finished-rematch.png" alt="Finished screen with winner ranking and same-player rematch button" loading="lazy">
+              </a>
+              <figcaption>Finished · Same-player rematch</figcaption>
+            </figure>
+            <figure class="remi-shot">
+              <a href="../assets/img/projects/remi-pwa/05-history.png" target="_blank" rel="noopener" title="Open full screenshot">
+                <img src="../assets/img/projects/remi-pwa/05-history.png" alt="Game history screen showing finished game summaries" loading="lazy">
+              </a>
+              <figcaption>History · Game summaries</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <aside class="case-aside">
+          <div class="case-card reveal">
+            <h3>Links</h3>
+            <div class="case-link-list">
+              <a href="https://github.com/ajihairi/remi-pwa" target="_blank" rel="noopener"><span>GitHub repo</span><span>↗</span></a>
+              <a href="../index.html#work"><span>All projects</span><span>→</span></a>
+              <a href="../index.html#experience"><span>Career log</span><span>→</span></a>
+            </div>
+          </div>
+          <div class="case-card reveal" style="--delay: 80ms">
+            <h3>Project note</h3>
+            <p>Mobile-first product build: interface design, scoring rules, online rooms, community leaderboards, PWA shell, and Supabase schema are all in the same repository. Screenshots show the seeded demo table.</p>
+          </div>
+          <div class="case-card reveal" style="--delay: 140ms">
+            <h3>Tags</h3>
+            <div class="case-tags"><span>Next.js 14</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>PWA</span><span>Vitest</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="../assets/img/logo-mark.svg" width="30" height="30" alt="">
+        <span>Hamzhya Salsatinnov Hairy</span>
+      </div>
+      <p class="footer-note">AI Product Manager · Enterprise SaaS · AI Systems</p>
+      <div class="footer-links">
+        <a href="../index.html#work">All projects ↑</a>
+        <a href="https://github.com/ajihairi" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

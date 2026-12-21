@@ -174,3 +174,11 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Added a Design teaser section (`#design`, `03 / Design`) to homepage between Career and Selected Work: top 3 design cards in a horizontal row (Kesia HIS, YELO Mobile, BRI Design System) plus a View all button linking to `design.html`.
 - Homepage nav and mobile nav `03 / Design` now point to `#design` on the homepage (other pages still link to `design.html`).
 - On small screens the 3 design cards become a horizontal snap-scroll row. Verified desktop and mobile: no errors, no overflow, all images load.
+
+
+## 2026-12-21
+
+- Added Remi Score Keeper (game-remi-pwa) to Work Project Showcase on homepage as the sixth card, with generated cover artboard `assets/img/projects/remi-pwa/cover.png`, tags (Next.js 14, TypeScript, Supabase, PWA), See Details link, and GitHub repo link.
+- Added `projects/remi-pwa.html` detail page covering setup/local pass-and-play, online rooms + join codes, scoreboard and Aturan Peuncit resets, same-player rematch, communities/leaderboards, history, PWA shell, tech notes, and a 5-screenshot gallery copied from `game-remi-pwa/docs/screenshots/`.
+- Updated `group-count` for Work Project Showcase to 06 projects and README project detail count to thirteen.
+- QA: desktop and mobile no console errors or horizontal overflow; remi gallery and homepage card render correctly.
