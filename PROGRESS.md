@@ -186,3 +186,9 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Removed GitHub repo links for Remi Score Keeper from homepage card and detail page; replaced with production app link https://remi-pwa-hamz.vercel.app/. Source repo is private.
 
 - Linked Remi Score Keeper to client Coffee shop Kopi Air Hujan (https://www.instagram.com/_kopiairhujan/) and added production domain https://remikuy.pages.dev/ as primary app link; Vercel deploy kept as alternate link.
+
+## 2026-12-22
+
+- Finalized Remi Score Keeper client details in homepage Work Project Showcase and `projects/remi-pwa.html`: client is Kopi Air Hujan (coffee shop community, https://www.instagram.com/_kopiairhujan/), primary production app link https://remikuy.pages.dev/, alternate deploy https://remi-pwa-hamz.vercel.app/.
+- Source repository remains private; no GitHub link is published on the portfolio.
+- QA on desktop and mobile: no errors, no overflow, all internal links valid, both production URLs return HTTP 200.
