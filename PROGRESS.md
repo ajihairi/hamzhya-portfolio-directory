@@ -184,3 +184,5 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - QA: desktop and mobile no console errors or horizontal overflow; remi gallery and homepage card render correctly.
 
 - Removed GitHub repo links for Remi Score Keeper from homepage card and detail page; replaced with production app link https://remi-pwa-hamz.vercel.app/. Source repo is private.
+
+- Linked Remi Score Keeper to client Coffee shop Kopi Air Hujan (https://www.instagram.com/_kopiairhujan/) and added production domain https://remikuy.pages.dev/ as primary app link; Vercel deploy kept as alternate link.
