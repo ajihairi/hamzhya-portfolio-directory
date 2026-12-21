@@ -178,7 +178,9 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 
 ## 2026-12-21
 
-- Added Remi Score Keeper (game-remi-pwa) to Work Project Showcase on homepage as the sixth card, with generated cover artboard `assets/img/projects/remi-pwa/cover.png`, tags (Next.js 14, TypeScript, Supabase, PWA), See Details link, and GitHub repo link.
+- Added Remi Score Keeper (game-remi-pwa) to Work Project Showcase on homepage as the sixth card, with generated cover artboard `assets/img/projects/remi-pwa/cover.png`, tags (Next.js 14, TypeScript, Supabase, PWA), See Details link, and production app link (`https://remi-pwa-hamz.vercel.app/`). GitHub repo is private and intentionally not linked.
 - Added `projects/remi-pwa.html` detail page covering setup/local pass-and-play, online rooms + join codes, scoreboard and Aturan Peuncit resets, same-player rematch, communities/leaderboards, history, PWA shell, tech notes, and a 5-screenshot gallery copied from `game-remi-pwa/docs/screenshots/`.
 - Updated `group-count` for Work Project Showcase to 06 projects and README project detail count to thirteen.
 - QA: desktop and mobile no console errors or horizontal overflow; remi gallery and homepage card render correctly.
+
+- Removed GitHub repo links for Remi Score Keeper from homepage card and detail page; replaced with production app link https://remi-pwa-hamz.vercel.app/. Source repo is private.
