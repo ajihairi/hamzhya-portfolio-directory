@@ -192,3 +192,7 @@ Timestamped build/work log. New sessions: read this file first to see where the 
 - Finalized Remi Score Keeper client details in homepage Work Project Showcase and `projects/remi-pwa.html`: client is Kopi Air Hujan (coffee shop community, https://www.instagram.com/_kopiairhujan/), primary production app link https://remikuy.pages.dev/, alternate deploy https://remi-pwa-hamz.vercel.app/.
 - Source repository remains private; no GitHub link is published on the portfolio.
 - QA on desktop and mobile: no errors, no overflow, all internal links valid, both production URLs return HTTP 200.
+
+## 2026-12-23
+
+- Changed PT Inari work experience location on homepage from "Batam, Indonesia" to "Indonesia" (keep Remote / Project-based).
